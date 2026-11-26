@@ -1,0 +1,1471 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nocowanki i Warsztaty | MAX FUN – Planeta Zabawy Olsztyn</title>
+  <meta name="description" content="Całonocne nocowanki od 20:00 do 9:00 pod opieką animatorów oraz kreatywne warsztaty świąteczne w MAX FUN Olsztyn! Nocowanka Mikołajkowa, Warsztaty Mikołajkowe, Nocowanka Integracyjna dla klas i edycja Andrzejkowa." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    /* Scoped KidCamp layout styles for nocowanki.html */
+    section[id],
+    .noc-capsule[id],
+    .noc-andrzejki-note[id] {
+      scroll-margin-top: 86px;
+    }
+
+    .nav-dropdown-menu a[aria-current="page"] {
+      background: rgba(237, 26, 133, 0.11);
+      color: var(--accent-magenta);
+    }
+
+    /* ----------------------------------------------------------------------
+       HERO (ref_1 Sky Anatomy)
+    ----------------------------------------------------------------------- */
+    .noc-hero .cloud-1 {
+      left: -120px;
+      top: 185px;
+    }
+
+    .noc-hero .hero-grid {
+      grid-template-columns: 1.24fr 0.96fr;
+      gap: 20px;
+    }
+
+    .noc-hero .hero-content {
+      position: relative;
+      z-index: 8;
+      text-align: left;
+    }
+
+    .noc-hero .hero-title-top {
+      color: #ffffff;
+      font-size: clamp(28px, 3.3vw, 37px);
+      line-height: 1.08;
+    }
+
+    .noc-hero .hero-title-main {
+      color: #ffffff;
+      font-size: clamp(40px, 4.8vw, 58px);
+      line-height: 1.02;
+      letter-spacing: -0.02em;
+      white-space: nowrap;
+    }
+
+    .noc-hero .hero-subtitle {
+      max-width: 400px;
+      font-size: 14px;
+      line-height: 1.58;
+      margin-bottom: 24px;
+    }
+
+    .noc-hero .hero-cta-row {
+      gap: 12px;
+    }
+
+    .noc-hero .hero-visual {
+      margin-bottom: -74px;
+    }
+
+    /* ----------------------------------------------------------------------
+       BAND 1: NOCOWANKA MIKOŁAJKOWA (Layout #4 Liquid-Wave Split) + W CENIE (Royal Purple)
+    ----------------------------------------------------------------------- */
+    .noc-tribe-section {
+      padding-top: 0;
+      background: #561578;
+    }
+
+    .noc-santa-split {
+      position: relative;
+      background: #181548;
+      overflow: hidden;
+    }
+
+    .noc-wave-mask {
+      position: absolute;
+      top: -2px;
+      left: -2px;
+      width: calc(100% + 4px);
+      height: calc(100% + 4px);
+      z-index: 1;
+      pointer-events: none;
+      filter: drop-shadow(8px 2px 20px rgba(8, 6, 36, 0.35));
+    }
+
+    .noc-wave-circle {
+      position: absolute;
+      border-radius: 50%;
+      z-index: 2;
+      pointer-events: none;
+    }
+
+    .noc-wave-circle--cyan {
+      width: 50px;
+      height: 50px;
+      left: 53.2%;
+      top: 17%;
+      margin-left: -25px;
+      background: linear-gradient(180deg, #43e0e2 0%, #1ea7c4 100%);
+      box-shadow: 0 0 0 6px rgba(255, 255, 255, 0.92), 0 14px 28px rgba(8, 6, 36, 0.38);
+      animation: nocBubbleFloat 6s ease-in-out infinite;
+    }
+
+    .noc-wave-circle--yellow {
+      width: 32px;
+      height: 32px;
+      left: 53.6%;
+      top: 72%;
+      margin-left: -16px;
+      background: linear-gradient(180deg, #ffce24 0%, #f39c00 100%);
+      box-shadow: 0 0 0 5px rgba(255, 255, 255, 0.92), 0 12px 24px rgba(8, 6, 36, 0.35);
+      animation: nocBubbleFloat 5.2s ease-in-out infinite reverse;
+    }
+
+    @keyframes nocBubbleFloat {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-7px); }
+    }
+
+    .noc-split-grid {
+      position: relative;
+      z-index: 3;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 76px;
+      align-items: center;
+      padding: 66px 0 70px;
+    }
+
+    .noc-split-copy {
+      max-width: 455px;
+    }
+
+    .noc-split-title {
+      font-family: var(--font-display);
+      font-size: clamp(32px, 3.8vw, 44px);
+      font-weight: 800;
+      line-height: 1.06;
+      color: #ffffff;
+      text-shadow: 0 3px 14px rgba(34, 6, 58, 0.3);
+      margin-bottom: 10px;
+    }
+
+    .noc-split-meta {
+      font-family: var(--font-display);
+      font-size: clamp(19px, 2vw, 22px);
+      font-weight: 800;
+      line-height: 1.28;
+      color: #ffffff;
+      margin-bottom: 16px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .noc-split-nowrap {
+      white-space: nowrap;
+    }
+
+    .noc-split-desc {
+      font-size: 14.5px;
+      line-height: 1.64;
+      font-weight: 600;
+      color: rgba(255, 255, 255, 0.92);
+      margin-bottom: 26px;
+    }
+
+    .noc-split-media {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .noc-mobile-wave-top,
+    .noc-mobile-wave-bottom {
+      display: none;
+    }
+
+    .noc-split-poster {
+      width: 100%;
+      max-width: 290px;
+      border: 5px solid #ffffff;
+      border-radius: 28px;
+      overflow: hidden;
+      background: #181548;
+      box-shadow: 0 20px 42px rgba(8, 6, 36, 0.45);
+    }
+
+    .noc-split-poster img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 683 / 1024;
+      object-fit: cover;
+      object-position: center;
+      transition: transform 0.25s ease;
+    }
+
+    .noc-split-poster:hover img {
+      transform: scale(1.025);
+    }
+
+    .noc-tribe-band {
+      position: relative;
+      background: #561578;
+      padding-top: 52px;
+    }
+
+    .noc-tribe-grid {
+      padding-bottom: 54px;
+    }
+
+    .badge-purple {
+      background: linear-gradient(180deg, #b55cf8 0%, #8624d6 100%);
+      box-shadow: 0 0 0 6px rgba(181, 92, 248, 0.25), 0 6px 14px rgba(54, 10, 92, 0.38);
+    }
+
+    /* ----------------------------------------------------------------------
+       BAND 3: WARSZTATY & INTEGRACJA TWO-CARD SPLIT (Vivid Magenta)
+    ----------------------------------------------------------------------- */
+    .noc-split-section {
+      position: relative;
+      background: linear-gradient(180deg, var(--mf-magenta-top) 0%, var(--mf-magenta-bot) 100%);
+      padding-top: 46px;
+      overflow: hidden;
+    }
+
+    .noc-split-inner {
+      position: relative;
+      z-index: 3;
+      padding-bottom: 54px;
+    }
+
+    .noc-split-heading {
+      text-align: center;
+      margin-bottom: 10px;
+    }
+
+    .noc-split-lead {
+      text-align: center;
+      font-size: 15px;
+      line-height: 1.55;
+      font-weight: 600;
+      color: rgba(255, 255, 255, 0.92);
+      max-width: 660px;
+      margin: 0 auto 34px;
+    }
+
+    .noc-prices-row {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 32px;
+      max-width: 780px;
+      margin: 0 auto;
+      align-items: stretch;
+    }
+
+    .noc-capsule {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      border-radius: 36px;
+      padding: 34px 28px;
+      box-shadow: 0 20px 42px rgba(68, 5, 48, 0.28);
+      transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.24s ease;
+    }
+
+    .noc-capsule:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 26px 48px rgba(68, 5, 48, 0.36);
+    }
+
+    .noc-capsule--white {
+      background: #ffffff;
+      border: 4px solid transparent;
+      color: #232245;
+    }
+
+    .noc-capsule--gold {
+      background: linear-gradient(180deg, #ffce24 0%, #f39c00 100%);
+      border: 4px solid #ffffff;
+      color: #281800;
+    }
+
+    .noc-cap-title {
+      font-family: var(--font-display);
+      font-size: 24px;
+      font-weight: 800;
+      line-height: 1.18;
+      margin-bottom: 4px;
+    }
+
+    .noc-cap-subtitle {
+      font-size: 14px;
+      height: 22px;
+      line-height: 22px;
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+
+    .noc-capsule--white .noc-cap-subtitle {
+      color: #525b76;
+    }
+
+    .noc-capsule--gold .noc-cap-subtitle {
+      color: #3d2400;
+    }
+
+    .noc-cap-price {
+      font-family: var(--font-display);
+      font-size: 52px;
+      font-weight: 800;
+      line-height: 1;
+      letter-spacing: -0.02em;
+      margin-bottom: 10px;
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+
+    .noc-cap-desc {
+      min-height: 44px;
+      font-size: 13.5px;
+      line-height: 1.55;
+      font-weight: 700;
+      margin-bottom: 24px;
+      max-width: 285px;
+    }
+
+    .noc-capsule--white .noc-cap-desc {
+      color: #525b76;
+    }
+
+    .noc-capsule--gold .noc-cap-desc {
+      color: #3d2400;
+    }
+
+    .noc-capsule .btn-pill {
+      margin-top: auto;
+    }
+
+    .noc-andrzejki-note {
+      text-align: center;
+      margin-top: 26px;
+      font-size: 13px;
+      line-height: 1.55;
+      font-weight: 700;
+      color: rgba(255, 255, 255, 0.9);
+    }
+
+    .noc-andrzejki-note a {
+      color: #ffe866;
+      font-weight: 800;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .noc-andrzejki-note a:hover {
+      color: #ffffff;
+    }
+
+    /* ----------------------------------------------------------------------
+       BAND 4: PLAN NOCOWANKI (ref_3 Two-Column Dotted Timeline)
+    ----------------------------------------------------------------------- */
+    .tl-node {
+      font-family: var(--font-display);
+      font-size: 18px;
+      font-weight: 800;
+      line-height: 1;
+    }
+
+    .noc-ridge-to-contact svg {
+      height: 76px;
+    }
+
+    /* ----------------------------------------------------------------------
+       BAND 5: ZAPISY I REZERWACJE (ref_4 Contact Form)
+    ----------------------------------------------------------------------- */
+    .noc-contact-heading {
+      text-align: center;
+      margin-bottom: 10px;
+    }
+
+    .noc-contact-lead {
+      text-align: center;
+      margin-bottom: 24px;
+    }
+
+    .noc-contact-lead a {
+      color: #ffffff;
+      font-weight: 800;
+      text-decoration: underline;
+      text-decoration-color: rgba(252, 185, 0, 0.68);
+      text-underline-offset: 3px;
+    }
+
+    .noc-contact-lead a:hover {
+      color: var(--accent-yellow);
+    }
+
+    #rezerwacja .contact-form input,
+    #rezerwacja .contact-form select,
+    #rezerwacja .contact-form textarea {
+      width: 100%;
+      padding: 13px 16px 13px 44px;
+      border: none;
+      border-radius: 18px;
+      background: rgba(255, 255, 255, 0.14);
+      color: var(--white);
+      font-family: var(--font-body);
+      font-size: 13.5px;
+      font-weight: 600;
+      outline: none;
+      transition: background-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    #rezerwacja .contact-form select {
+      padding-right: 40px;
+      appearance: none;
+      -webkit-appearance: none;
+      cursor: pointer;
+    }
+
+    #rezerwacja .contact-form select:invalid {
+      color: rgba(255, 255, 255, 0.65);
+    }
+
+    #rezerwacja .contact-form select option {
+      background: #232245;
+      color: #ffffff;
+    }
+
+    .noc-select-chevron {
+      position: absolute;
+      right: 16px;
+      color: rgba(255, 255, 255, 0.72);
+      pointer-events: none;
+      display: inline-flex;
+    }
+
+    #rezerwacja .contact-form input:focus,
+    #rezerwacja .contact-form select:focus,
+    #rezerwacja .contact-form textarea:focus {
+      background: rgba(255, 255, 255, 0.22);
+      box-shadow: 0 0 0 2px var(--accent-yellow);
+    }
+
+    #rezerwacja .contact-form-footer .btn-pill {
+      margin-left: auto;
+    }
+
+    /* ----------------------------------------------------------------------
+       RESPONSIVE BREAKPOINTS
+    ----------------------------------------------------------------------- */
+    @media (min-width: 961px) {
+      .mf-fold-wrap .mf-fold-mobile-only-btn {
+        display: none;
+      }
+    }
+
+    @media (max-width: 960px) {
+      .noc-hero .hero-visual,
+      .noc-hero .cloud,
+      .noc-tribe-band .tribe-visual,
+      #rezerwacja .contact-visual {
+        display: none;
+      }
+
+      .noc-hero .hero-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+
+      .noc-hero .hero-content {
+        text-align: center;
+      }
+
+      .noc-hero .hero-title-main {
+        white-space: normal;
+      }
+
+      .noc-hero .hero-subtitle {
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .noc-hero .hero-cta-row {
+        justify-content: center;
+      }
+
+      .noc-santa-split {
+        background: linear-gradient(180deg, #76198c 0%, #561578 100%);
+      }
+
+      .noc-wave-mask,
+      .noc-wave-circle {
+        display: none;
+      }
+
+      .noc-split-grid {
+        grid-template-columns: 1fr;
+        gap: 0;
+        padding: 44px 0 0;
+        text-align: center;
+      }
+
+      .noc-split-copy {
+        max-width: 540px;
+        margin: 0 auto;
+        text-align: center;
+        padding-bottom: 42px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .noc-split-desc {
+        margin-left: auto;
+        margin-right: auto;
+        text-align: center;
+      }
+
+      .noc-split-media {
+        position: relative;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        background: #181548;
+        margin: 0 -28px;
+        padding: 54px 28px 56px;
+      }
+
+      .noc-split-poster {
+        margin: 0 auto;
+      }
+
+      .noc-mobile-wave-top,
+      .noc-mobile-wave-bottom {
+        display: block;
+        position: absolute;
+        left: 0;
+        width: 100%;
+        line-height: 0;
+        pointer-events: none;
+      }
+
+      .noc-mobile-wave-top {
+        top: -1px;
+      }
+
+      .noc-mobile-wave-bottom {
+        bottom: -1px;
+      }
+
+      .noc-mobile-wave-top svg,
+      .noc-mobile-wave-bottom svg {
+        display: block;
+        width: 100%;
+        height: 26px;
+      }
+
+      .noc-tribe-grid,
+      .noc-tribe-band .tribe-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+
+      .noc-tribe-band .tribe-content {
+        max-width: 540px;
+        margin: 0 auto;
+      }
+
+      .noc-tribe-band .steps-list {
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      #wydarzenia .carousel-wrapper {
+        justify-content: center;
+      }
+
+      #wydarzenia .activities-track {
+        justify-items: center;
+      }
+
+      #wydarzenia .activity-card {
+        width: 100%;
+        text-align: center;
+      }
+
+      #wydarzenia .carousel-dots {
+        justify-content: center;
+      }
+
+      .noc-split-heading,
+      .noc-split-lead {
+        text-align: center;
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .noc-prices-row {
+        grid-template-columns: 1fr;
+        max-width: 420px;
+        margin-left: auto;
+        margin-right: auto;
+        justify-items: center;
+      }
+
+      .noc-capsule {
+        width: 100%;
+        text-align: center;
+        align-items: center;
+      }
+
+      .noc-cap-subtitle {
+        height: auto;
+        min-height: 22px;
+      }
+
+      .noc-cap-desc {
+        margin-left: auto;
+        margin-right: auto;
+        text-align: center;
+      }
+
+      .noc-andrzejki-note {
+        max-width: 520px;
+        margin-left: auto;
+        margin-right: auto;
+        text-align: center;
+      }
+
+      #harmonogram .timeline-columns,
+      #harmonogram .timeline-col,
+      #harmonogram .timeline-list,
+      #harmonogram .timeline-item,
+      #harmonogram .tl-body {
+        text-align: center;
+      }
+
+      #harmonogram .timeline-col {
+        max-width: 480px;
+        width: 100%;
+        margin: 0 auto;
+      }
+
+      #harmonogram .timeline-item {
+        align-items: center;
+      }
+
+      #rezerwacja .contact-form-wrap {
+        max-width: 520px;
+        width: 100%;
+        margin: 0 auto;
+        text-align: center;
+      }
+
+      #rezerwacja .contact-form-footer {
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+      }
+
+      #rezerwacja .contact-form-footer .btn-pill {
+        margin-left: auto;
+        margin-right: auto;
+      }
+    }
+
+    @media (max-width: 580px) {
+      .noc-hero .hero-title-main {
+        font-size: clamp(32px, 8.6vw, 44px);
+      }
+
+      .noc-split-media {
+        margin: 0 -18px;
+        padding: 48px 18px 50px;
+      }
+
+      .noc-split-poster {
+        max-width: 270px;
+      }
+
+      #wydarzenia .activity-card {
+        max-width: 340px;
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .noc-capsule {
+        padding: 28px 22px;
+      }
+
+      .noc-cap-price {
+        font-size: clamp(38px, 10.5vw, 52px);
+      }
+
+      .noc-cap-desc {
+        min-height: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- TOP NAVIGATION -->
+  <header class="site-header" id="top">
+    <div class="header-top-stripe"></div>
+    <div class="container header-inner">
+      <a href="index.html" class="logo-tab" aria-label="MAX FUN – Planeta Zabawy">
+        <img src="assets/photos/max-fun-logo-alpha.webp" alt="MAX FUN Logo" class="logo-img" />
+        <span class="logo-sub">PLANETA ZABAWY</span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Główna nawigacja">
+        <a href="index.html" class="nav-link">START</a>
+        <a href="atrakcje.html" class="nav-link">ATRAKCJE</a>
+        <a href="cennik.html" class="nav-link">CENNIK</a>
+        <div class="nav-dropdown">
+          <button type="button" class="nav-link nav-dropdown-trigger active" aria-expanded="false">
+            <span>OFERTA</span>
+            <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </button>
+          <div class="nav-dropdown-menu">
+            <a href="urodziny.html">Oferta Urodzinowa</a>
+            <a href="grupy.html">Oferta Grupowa &amp; Mikołajkowa</a>
+            <a href="nocowanki.html" aria-current="page">Nocowanki i Warsztaty <span class="nav-badge-new">NOWE</span></a>
+          </div>
+        </div>
+        <a href="kawiarnia.html" class="nav-link">KAWIARNIA</a>
+        <a href="kontakt.html" class="nav-link">KONTAKT</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Otwórz menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         HERO: NOCOWANKI I WARSZTATY (Sky Cyan-Blue + Clouds)
+    ========================================================== -->
+    <section class="hero-section noc-hero" id="start">
+      <svg class="cloud cloud-1" viewBox="0 0 220 90" aria-hidden="true">
+        <path d="M35 80h150a25 25 0 0 0 4-49.7A38 38 0 0 0 116 18a32 32 0 0 0-56 17.5A24 24 0 0 0 35 80Z" fill="#ffffff"/>
+      </svg>
+      <svg class="cloud cloud-2" viewBox="0 0 180 74" aria-hidden="true">
+        <path d="M26 66h128a20 20 0 0 0 3-39.8A30 30 0 0 0 98 14a26 26 0 0 0-46 14A20 20 0 0 0 26 66Z" fill="#ffffff"/>
+      </svg>
+      <svg class="cloud cloud-3" viewBox="0 0 160 64" aria-hidden="true">
+        <path d="M22 58h116a18 18 0 0 0 2-35.8A27 27 0 0 0 86 12a22 22 0 0 0-40 12A18 18 0 0 0 22 58Z" fill="#ffffff"/>
+      </svg>
+      <svg class="cloud cloud-4" viewBox="0 0 140 58" aria-hidden="true">
+        <path d="M20 52h100a16 16 0 0 0 2-31.8A24 24 0 0 0 74 10a20 20 0 0 0-35 10A16 16 0 0 0 20 52Z" fill="#ffffff"/>
+      </svg>
+
+      <div class="hero-sparkles" aria-hidden="true">
+        <span class="sparkle s1"></span>
+        <span class="sparkle s2"></span>
+        <span class="sparkle s3"></span>
+        <span class="sparkle s4"></span>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <h1 class="hero-title">
+            <span class="hero-title-top">Imprezy specjalne</span>
+            <span class="hero-title-main">Nocowanki i Warsztaty</span>
+          </h1>
+          <p class="hero-subtitle">
+            Całonocne przygody od 20:00 do 9:00 pod opieką animatorów oraz kreatywne warsztaty świąteczne pełne atrakcji i niespodzianek!
+          </p>
+          <div class="hero-cta-row">
+            <a href="#mikolajkowa" class="btn-pill btn-yellow">
+              <span>NOCOWANKA MIKOŁAJKOWA</span>
+              <span class="btn-circle-icon" aria-hidden="true">
+                <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+              </span>
+            </a>
+            <a href="#warsztaty" class="btn-pill btn-magenta">
+              <span>WARSZTATY I INTEGRACJA</span>
+              <span class="btn-circle-icon" aria-hidden="true">
+                <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+              </span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-kart-wrap">
+            <img src="assets/illustrations/hero-kart.png" alt="Kolorowy pojazd Max Fun pełen uśmiechniętych dzieci w goglach VR i balonów" class="hero-kart-img" />
+            <div class="hero-kart-shadow" aria-hidden="true"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Rolling Double Hill Wave Transition to Royal Purple -->
+      <div class="wave-divider wave-hero-bottom" aria-hidden="true">
+        <svg viewBox="0 0 1440 130" preserveAspectRatio="none">
+          <path d="M0,78 C240,126 480,28 760,64 C1040,100 1260,34 1440,56 L1440,130 L0,130 Z" fill="#8f29a8" opacity="0.55"></path>
+          <path d="M0,92 C280,42 540,122 860,72 C1120,32 1310,74 1440,62 L1440,130 L0,130 Z" fill="#76198c"></path>
+        </svg>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         BAND 1: NOCOWANKA MIKOŁAJKOWA + W CENIE NOCOWANKI (Royal Purple)
+    ========================================================== -->
+    <section class="tribe-section noc-tribe-section" id="mikolajkowa">
+      <!-- Layout #4: Full-Width Organic Liquid-Wave Split Showcase -->
+      <div class="noc-santa-split">
+        <svg class="noc-wave-mask" viewBox="0 0 1440 540" preserveAspectRatio="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="nocWaveGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#76198c" />
+              <stop offset="100%" stop-color="#561578" />
+            </linearGradient>
+          </defs>
+          <path d="M-4,-4 L1444,-4 L1444,22 C1220,42 1000,8 790,26 C780,86 716,104 716,164 C716,224 786,226 786,278 C786,332 714,344 714,402 C714,458 778,476 788,514 C1000,532 1220,498 1444,518 L1444,544 L-4,544 Z" fill="url(#nocWaveGrad)" />
+        </svg>
+
+        <span class="noc-wave-circle noc-wave-circle--cyan" aria-hidden="true"></span>
+        <span class="noc-wave-circle noc-wave-circle--yellow" aria-hidden="true"></span>
+
+        <div class="container">
+          <div class="noc-split-grid">
+            <div class="noc-split-copy">
+              <h2 class="noc-split-title">Nocowanka Mikołajkowa</h2>
+              <p class="noc-split-meta"><span class="nowrap">159 zł / os.</span> &middot; 5–6 grudnia 2026 &middot; <span class="noc-split-nowrap">20:00 – 09:00</span></p>
+              <p class="noc-split-desc">
+                Całonocna zabawa bez ograniczeń, kino z popcornem, kolacja i śniadanie, warsztaty ozdób choinkowych, kalambury, dyskoteka, poranna wizyta Mikołaja i prezent dla każdego dziecka.
+              </p>
+              <a href="#rezerwacja" class="btn-pill btn-yellow" data-select-event="Nocowanka Mikołajkowa">
+                <span>ZAPISZ DZIECKO</span>
+                <span class="btn-circle-icon" aria-hidden="true">
+                  <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                </span>
+              </a>
+            </div>
+
+            <div class="noc-split-media">
+              <div class="noc-mobile-wave-top" aria-hidden="true">
+                <svg viewBox="0 0 600 26" preserveAspectRatio="none">
+                  <path d="M0,0 L600,0 L600,10 C430,28 190,26 0,8 Z" fill="#561578"></path>
+                </svg>
+              </div>
+
+              <figure class="noc-split-poster">
+                <img src="assets/photos/Nocowanka-Mikolajkowa-683x1024.jpg" alt="Plakat Nocowanka Mikołajkowa w MAX FUN Olsztyn – 5–6 grudnia 2026" data-lightbox-src="assets/photos/Nocowanka-Mikolajkowa-683x1024.jpg" data-lightbox-caption="Nocowanka Mikołajkowa w Max Fun – 5–6 grudnia 2026" />
+              </figure>
+
+              <div class="noc-mobile-wave-bottom" aria-hidden="true">
+                <svg viewBox="0 0 600 26" preserveAspectRatio="none">
+                  <path d="M0,26 L600,26 L600,16 C410,0 170,2 0,18 Z" fill="#561578"></path>
+                </svg>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="noc-tribe-band">
+        <svg class="section-dotted-arc arc-tribe" viewBox="0 0 1200 420" fill="none" aria-hidden="true">
+          <path d="M-40 320 C 260 40, 740 420, 1240 110" stroke="rgba(255,255,255,0.16)" stroke-width="2" stroke-dasharray="6 8" />
+        </svg>
+
+        <div class="container tribe-grid noc-tribe-grid">
+          <div class="tribe-visual">
+            <div class="mascot-wrap">
+              <img src="assets/illustrations/mascot-explorer.png" alt="Odkrywca Planety Zabawy Max Fun z goglami VR i małym robotem" class="mascot-img" />
+              <div class="mascot-shadow" aria-hidden="true"></div>
+            </div>
+          </div>
+
+          <div class="tribe-content">
+            <h2 class="section-heading-playful">W cenie nocowanki</h2>
+
+            <ol class="steps-list">
+              <li class="step-item">
+                <div class="step-badge badge-cyan">1</div>
+                <div class="step-text">
+                  <h3>Opieka animatorów przez całą noc</h3>
+                  <p>Bezpieczna i pełna energii noc pod okiem doświadczonych animatorów od 20:00 do 9:00.</p>
+                </div>
+              </li>
+
+              <li class="step-item">
+                <div class="step-badge badge-yellow">2</div>
+                <div class="step-text">
+                  <h3>Udział we wszystkich atrakcjach i dyskotece</h3>
+                  <p>Nielimitowana zabawa w strefach Max Fun, kino z popcornem, kalambury i taneczna noc.</p>
+                </div>
+              </li>
+
+              <li class="step-item">
+                <div class="step-badge badge-magenta">3</div>
+                <div class="step-text">
+                  <h3>Wyżywienie — kolacja i śniadanie</h3>
+                  <p>Smaczna kolacja wieczorem oraz pożywne śniadanie przed odbiorem dzieci.</p>
+                </div>
+              </li>
+
+              <li class="step-item">
+                <div class="step-badge badge-purple">4</div>
+                <div class="step-text">
+                  <h3>Materiały warsztatowe i prezent od Mikołaja</h3>
+                  <p>Warsztaty ozdób choinkowych oraz poranna wizyta Świętego Mikołaja z upominkiem dla każdego dziecka.</p>
+                </div>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+
+      <!-- Silhouette Ridge Transition into Midnight Cosmic Navy -->
+      <div class="silhouette-ridge ridge-to-night" aria-hidden="true">
+        <svg viewBox="0 0 1440 96" preserveAspectRatio="none">
+          <path d="M0,48 Q180,18 360,44 T720,38 T1080,46 T1440,34 L1440,96 L0,96 Z" fill="#13123c"/>
+          <g fill="#13123c">
+            <path d="M90,46 L104,22 L118,46 Z" />
+            <path d="M124,44 L134,27 L144,44 Z" />
+            <circle cx="176" cy="34" r="10" />
+            <ellipse cx="176" cy="34" rx="18" ry="4" fill="none" stroke="#13123c" stroke-width="3" transform="rotate(-15 176 34)" />
+            <path d="M688,42 L720,10 L752,42 Z" />
+            <path d="M716,12 L716,4 M716,4 L728,8 L716,12" stroke="#13123c" stroke-width="2" />
+            <path d="M1170,45 L1186,20 L1202,45 Z" />
+            <path d="M1210,43 L1222,25 L1234,43 Z" />
+            <path d="M1290,41 L1308,16 L1326,41 Z" />
+          </g>
+        </svg>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         BAND 2: WSZYSTKIE WYDARZENIA (Midnight Cosmic Carousel)
+    ========================================================== -->
+    <section class="activities-section" id="wydarzenia">
+      <div class="night-sky-decor" aria-hidden="true">
+        <svg class="night-moon" width="38" height="38" viewBox="0 0 40 40">
+          <path d="M26 6a14 14 0 1 0 9 24.5A11.5 11.5 0 0 1 26 6Z" fill="#fcb900"/>
+        </svg>
+        <svg class="night-dotted-line" viewBox="0 0 1200 130" fill="none">
+          <path d="M40 90 Q 340 15, 600 52 T 1160 72" stroke="rgba(255,255,255,0.18)" stroke-width="1.8" stroke-dasharray="5 7"/>
+        </svg>
+        <span class="star st-1"></span>
+        <span class="star st-2"></span>
+        <span class="star st-3"></span>
+        <span class="star st-4"></span>
+        <span class="star st-5"></span>
+        <span class="star st-6"></span>
+        <span class="star st-7"></span>
+        <span class="star st-8"></span>
+        <span class="star st-9"></span>
+        <span class="star st-10"></span>
+      </div>
+
+      <div class="container">
+        <div class="section-header-centered">
+          <h2 class="section-heading-caps">WSZYSTKIE WYDARZENIA</h2>
+        </div>
+
+        <div class="carousel-wrapper">
+          <button class="carousel-arrow prev-btn" id="nocPrevBtn" aria-label="Poprzednie wydarzenie">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+          </button>
+
+          <div class="activities-track" id="nocCarouselTrack" role="region" aria-label="Karuzela nocowanek i warsztatów Max Fun"></div>
+
+          <button class="carousel-arrow next-btn" id="nocNextBtn" aria-label="Następne wydarzenie">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+          </button>
+        </div>
+
+        <div class="carousel-dots" id="nocCarouselDots" aria-label="Wybierz wydarzenie"></div>
+      </div>
+
+      <!-- Silhouette Ridge Transition into Vivid Magenta -->
+      <div class="silhouette-ridge ridge-from-night" aria-hidden="true">
+        <svg viewBox="0 0 1440 92" preserveAspectRatio="none">
+          <path d="M0,50 Q210,16 420,46 T840,38 T1200,52 T1440,32 L1440,92 L0,92 Z" fill="#d81b7f"/>
+          <g fill="#d81b7f">
+            <path d="M110,48 L124,22 L138,48 Z" />
+            <path d="M144,44 L156,26 L168,44 Z" />
+            <path d="M980,44 L1008,14 L1036,44 Z" />
+            <path d="M1260,46 L1274,24 L1288,46 Z" />
+            <path d="M1294,42 L1306,22 L1318,42 Z" />
+          </g>
+        </svg>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         BAND 3: WARSZTATY I INTEGRACJE (Vivid Magenta Two-Card Split)
+    ========================================================== -->
+    <section class="noc-split-section" id="warsztaty">
+      <div class="container noc-split-inner">
+        <h2 class="section-heading-playful noc-split-heading">Warsztaty i Integracje</h2>
+        <p class="noc-split-lead">
+          Zapisy indywidualne na 6 grudnia oraz nocowanki klasowe dla szkół podstawowych
+        </p>
+
+        <div class="noc-prices-row">
+          <article class="noc-capsule noc-capsule--white">
+            <h3 class="noc-cap-title">Warsztaty Mikołajkowe</h3>
+            <p class="noc-cap-subtitle">6 grudnia &middot; 10:00 – 12:00</p>
+            <strong class="noc-cap-price"><span class="nowrap">79 zł / os.</span></strong>
+            <p class="noc-cap-desc">
+              Opieka animatorów, wszystkie atrakcje oraz materiały plastyczne i warsztatowe.
+            </p>
+            <a href="#rezerwacja" class="btn-pill btn-yellow" data-select-event="Warsztaty Mikołajkowe">
+              <span>ZAPISZ DZIECKO</span>
+              <span class="btn-circle-icon" aria-hidden="true">
+                <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+              </span>
+            </a>
+          </article>
+
+          <article class="noc-capsule noc-capsule--gold" id="integracyjna">
+            <h3 class="noc-cap-title">Nocowanka Integracyjna</h3>
+            <p class="noc-cap-subtitle">Szkoły podstawowe &middot; min. 20 osób</p>
+            <strong class="noc-cap-price"><span class="nowrap">139–159 zł</span></strong>
+            <p class="noc-cap-desc">
+              20–40 osób: <span class="nowrap">159 zł/os.</span> &middot; pow. 40 osób: <span class="nowrap">139 zł/os.</span> Kolacja, śniadanie i <span class="nowrap">20:00–09:00</span>.
+            </p>
+            <a href="#rezerwacja" class="btn-pill btn-magenta" data-select-event="Nocowanka Integracyjna">
+              <span>ZAPISZ KLASĘ</span>
+              <span class="btn-circle-icon" aria-hidden="true">
+                <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+              </span>
+            </a>
+          </article>
+        </div>
+
+        <p class="noc-andrzejki-note" id="andrzejkowa">
+          Nocowanka Andrzejkowa (28–29.11.2026 &middot; <span class="nowrap">159 zł/os.</span>) — brak wolnych miejsc. <a href="#mikolajkowa">Sprawdź Nocowankę Mikołajkową</a>
+        </p>
+      </div>
+
+      <!-- Rolling Wave into Electric Blue Timeline -->
+      <div class="wave-divider wave-to-blue" aria-hidden="true">
+        <svg viewBox="0 0 1440 100" preserveAspectRatio="none">
+          <path d="M0,26 C320,98 680,-10 1060,56 C1250,88 1370,64 1440,42 L1440,100 L0,100 Z" fill="#279be9"></path>
+        </svg>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         BAND 4: PLAN NOCOWANKI (Electric Blue Dotted Timeline)
+    ========================================================== -->
+    <section class="schedule-section" id="harmonogram">
+      <svg class="schedule-trail-svg" viewBox="0 0 1200 780" fill="none" aria-hidden="true">
+        <path d="M60 40 C 260 140, 420 60, 600 72 C 820 86, 1080 180, 1080 420 C 1080 650, 760 720, 560 740" stroke="rgba(255,255,255,0.18)" stroke-width="2" stroke-dasharray="6 8"/>
+      </svg>
+
+      <div class="container">
+        <div class="section-header-centered">
+          <h2 class="section-heading-caps">PLAN NOCOWANKI</h2>
+        </div>
+
+        <div class="mf-fold-wrap" style="margin-bottom:24px;"><button type="button" class="mf-fold-trigger mf-fold-trigger--light mf-fold-mobile-only-btn" data-fold-toggle="#nocHarmonogramFold" aria-expanded="false" aria-controls="nocHarmonogramFold" data-label-closed="Rozwiń harmonogram i zasady (1–8)" data-label-open="Zwiń harmonogram i zasady">Rozwiń harmonogram i zasady (1–8)</button></div>
+
+        <div id="nocHarmonogramFold" class="mf-mobile-fold">
+          <div class="timeline-columns">
+            <div class="timeline-col timeline-cyan">
+              <h3 class="timeline-col-title">WIECZÓR</h3>
+              <ol class="timeline-list">
+                <li class="timeline-item">
+                  <div class="tl-node tl-cyan" aria-hidden="true">1</div>
+                  <div class="tl-body">
+                    <h4>20:00 · Przyjazd i integracja</h4>
+                    <p>Powitanie uczestników z animatorami oraz poznanie zasad zabawy.</p>
+                  </div>
+                </li>
+
+                <li class="timeline-item">
+                  <div class="tl-node tl-cyan" aria-hidden="true">2</div>
+                  <div class="tl-body">
+                    <h4>20:30 · Zabawa bez ograniczeń i dyskoteka</h4>
+                    <p>Korzystanie ze stref bawialni, trampolin oraz taneczne hity.</p>
+                  </div>
+                </li>
+
+                <li class="timeline-item">
+                  <div class="tl-node tl-cyan" aria-hidden="true">3</div>
+                  <div class="tl-body">
+                    <h4>21:30 · Warsztaty i kalambury</h4>
+                    <p>Kreatywne tworzenie ozdób oraz świąteczne zadania drużynowe.</p>
+                  </div>
+                </li>
+
+                <li class="timeline-item">
+                  <div class="tl-node tl-cyan" aria-hidden="true">4</div>
+                  <div class="tl-body">
+                    <h4>22:30 · Pyszna kolacja</h4>
+                    <p>Wspólny posiłek uzupełniający energię przed dalszą częścią wieczoru.</p>
+                  </div>
+                </li>
+              </ol>
+            </div>
+
+            <div class="timeline-col timeline-yellow">
+              <h3 class="timeline-col-title">NOC I PORANEK</h3>
+              <ol class="timeline-list">
+                <li class="timeline-item">
+                  <div class="tl-node tl-yellow" aria-hidden="true">5</div>
+                  <div class="tl-body">
+                    <h4>23:15 · Kino z popcornem</h4>
+                    <p>Świąteczny seans filmowy w przytulnej strefie relaksu.</p>
+                  </div>
+                </li>
+
+                <li class="timeline-item">
+                  <div class="tl-node tl-yellow" aria-hidden="true">6</div>
+                  <div class="tl-body">
+                    <h4>00:30 · Nocleg pod opieką animatorów</h4>
+                    <p>Spokojny sen pod stałą, całonocną opieką zespołu Max Fun.</p>
+                  </div>
+                </li>
+
+                <li class="timeline-item">
+                  <div class="tl-node tl-yellow" aria-hidden="true">7</div>
+                  <div class="tl-body">
+                    <h4>08:00 · Śniadanie i wizyta Mikołaja</h4>
+                    <p>Poranny posiłek, spotkanie ze Świętym Mikołajem i wręczenie prezentów.</p>
+                  </div>
+                </li>
+
+                <li class="timeline-item">
+                  <div class="tl-node tl-yellow" aria-hidden="true">8</div>
+                  <div class="tl-body">
+                    <h4>09:00 · Odbiór dzieci</h4>
+                    <p>Bezpieczne pożegnanie i przekazanie młodych odkrywców rodzicom.</p>
+                  </div>
+                </li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Silhouette Ridge Transition into Deep Contact Purple -->
+      <div class="silhouette-ridge noc-ridge-to-contact" aria-hidden="true">
+        <svg viewBox="0 0 1440 88" preserveAspectRatio="none">
+          <path d="M0,48 Q260,10 560,46 T1100,32 T1440,46 L1440,88 L0,88 Z" fill="#6b157e"/>
+          <g fill="#6b157e">
+            <path d="M130,38 L146,12 L162,38 Z"/>
+            <path d="M168,36 L180,18 L192,36 Z"/>
+            <path d="M620,46 L638,16 L656,46 Z"/>
+            <path d="M1220,38 L1236,14 L1252,38 Z"/>
+            <path d="M1258,36 L1270,18 L1282,36 Z"/>
+          </g>
+        </svg>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         BAND 5: ZAPISY I REZERWACJE (Deep Purple Contact Diorama)
+    ========================================================== -->
+    <section class="contact-section" id="rezerwacja">
+      <svg class="section-dotted-arc arc-contact" viewBox="0 0 1200 460" fill="none" aria-hidden="true">
+        <path d="M120 40 C 680 -20, 1140 160, 960 440" stroke="rgba(255,255,255,0.14)" stroke-width="2" stroke-dasharray="6 8"/>
+      </svg>
+
+      <div class="container contact-grid">
+        <div class="contact-visual">
+          <div class="diorama-wrap">
+            <img src="assets/illustrations/contact-diorama.png" alt="Miniaturowa wyspa Planety Zabawy Max Fun ze zjeżdżalnią, trampoliną, gokartami i kawiarnią" class="diorama-img" />
+            <div class="diorama-glow" aria-hidden="true"></div>
+          </div>
+        </div>
+
+        <div class="contact-form-wrap">
+          <h2 class="section-heading-caps contact-heading noc-contact-heading">ZAPISY I REZERWACJE</h2>
+          <p class="contact-lead noc-contact-lead">
+            Zapisy indywidualne: <a href="tel:+48730332282">730 332 282</a> · Grupy szkolne: <a href="tel:+48536435685">536 435 685</a> · <a href="mailto:urodziny.olsztyn@maxfun.pl">urodziny.olsztyn@maxfun.pl</a><br />
+            Liczba miejsc jest ograniczona — obowiązują wcześniejsze zapisy.
+          </p>
+
+          <form class="contact-form" id="nocowankiBookingForm" novalidate>
+            <div class="input-group">
+              <span class="input-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+              </span>
+              <input type="text" name="name" id="nocName" placeholder="Imię rodzica lub nauczyciela" aria-label="Imię rodzica lub nauczyciela" required />
+            </div>
+
+            <div class="input-group">
+              <span class="input-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </span>
+              <input type="text" name="contact" id="nocContact" placeholder="Telefon lub adres e-mail" aria-label="Telefon lub adres e-mail" required />
+            </div>
+
+            <div class="input-group">
+              <span class="input-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+              </span>
+              <select name="event" id="nocEvent" aria-label="Wybrane wydarzenie" required>
+                <option value="">Wybrane wydarzenie (wybierz z listy)</option>
+                <option value="Nocowanka Mikołajkowa">Nocowanka Mikołajkowa (05–06.12.2026 · 159 zł / os.)</option>
+                <option value="Warsztaty Mikołajkowe">Warsztaty Mikołajkowe (06.12.2026 · 79 zł / os.)</option>
+                <option value="Nocowanka Integracyjna">Nocowanka Integracyjna dla klas (szkoły · 139–159 zł / os.)</option>
+              </select>
+              <span class="noc-select-chevron" aria-hidden="true">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              </span>
+            </div>
+
+            <div class="input-group input-group-textarea">
+              <span class="input-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+              </span>
+              <textarea name="details" id="nocDetails" rows="4" placeholder="Imię i wiek dziecka lub liczba uczniów" aria-label="Imię i wiek dziecka lub liczba uczniów" required></textarea>
+            </div>
+
+            <div class="contact-form-footer">
+              <p class="form-status" id="nocFormStatus" role="status" aria-live="polite"></p>
+              <button type="submit" class="btn-pill btn-yellow">
+                <span>WYŚLIJ ZGŁOSZENIE</span>
+                <span class="btn-circle-icon" aria-hidden="true">
+                  <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                </span>
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <!-- Rolling Wave into Electric Blue Footer -->
+      <div class="wave-divider wave-to-footer" aria-hidden="true">
+        <svg viewBox="0 0 1440 84" preserveAspectRatio="none">
+          <path d="M0,18 C360,92 840,-12 1440,56 L1440,84 L0,84 Z" fill="#258ae0"></path>
+        </svg>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       FOOTER (Electric Blue Wave Footer)
+  ========================================================== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="footer-logo-link">
+          <img src="assets/photos/max-fun-logo-alpha.webp" alt="MAX FUN Logo" class="footer-logo-img" />
+        </a>
+        <p class="footer-tagline">Planeta Zabawy w Olsztynie — automaty, trampoliny, VR, gokarty i kawiarnia dla całej rodziny.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>NAWIGACJA</h4>
+        <ul>
+          <li><a href="atrakcje.html">Atrakcje</a></li>
+          <li><a href="cennik.html">Cennik i bilety</a></li>
+          <li><a href="urodziny.html">Oferta urodzinowa</a></li>
+          <li><a href="grupy.html">Oferta grupowa</a></li>
+          <li><a href="nocowanki.html">Nocowanki i warsztaty</a></li>
+          <li><a href="kawiarnia.html">Max Fun Cafe</a></li>
+          <li><a href="kontakt.html">Kontakt i regulaminy</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>KONTAKT</h4>
+        <ul class="footer-contact-list">
+          <li>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <span><a href="tel:+48536435685">536 435 685</a> / <a href="tel:+48730332282">730 332 282</a></span>
+          </li>
+          <li>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            <a href="mailto:urodziny.olsztyn@maxfun.pl">urodziny.olsztyn@maxfun.pl</a>
+          </li>
+          <li>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span>ul. Juliana Tuwima 25, 10-747 Olsztyn<br />(Górny parking Leroy Merlin)</span>
+          </li>
+          <li>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            <span>Pon – Nd: 9:00 – 21:00</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>DOŁĄCZ DO NAS</h4>
+        <div class="social-row">
+          <a href="https://maxfun.pl/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="https://maxfun.pl/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <a href="https://maps.google.com/?q=Juliana+Tuwima+25,+10-747+Olsztyn" target="_blank" rel="noopener noreferrer" aria-label="Google Maps">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </a>
+        </div>
+        <div class="footer-docs">
+          <a href="kontakt.html#regulaminy">Regulaminy do pobrania</a>
+          <a href="kontakt.html#regulaminy">Formularz zgody rodzica</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <span>&copy; 2026 MAX FUN – Planeta Zabawy Olsztyn</span>
+        <div class="footer-legal">
+          <a href="https://maxfun.pl/" target="_blank" rel="noopener noreferrer">Regulamin</a>
+          <a href="https://maxfun.pl/" target="_blank" rel="noopener noreferrer">Polityka prywatności</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const nocEvents = [
+        {
+          title: 'NOCOWANKA MIKOŁAJKOWA',
+          desc: '05–06.12 · <span class="nowrap">159 zł / os.</span> — Całonocna przygoda od 20:00 do 9:00 z kinem, dyskoteką i wizytą Mikołaja.',
+          img: 'assets/photos/Nocowanka-Mikolajkowa-683x1024.jpg',
+          pos: 'center 12%'
+        },
+        {
+          title: 'WARSZTATY MIKOŁAJKOWE',
+          desc: '06.12 · 10:00–12:00 · <span class="nowrap">79 zł / os.</span> — Kreatywne warsztaty świąteczne z animatorami i zabawą w strefach Max Fun.',
+          img: 'assets/photos/mikolajki-maxfun-853x1024.jpg',
+          pos: 'center 10%'
+        },
+        {
+          title: 'NOCOWANKA INTEGRACYJNA',
+          desc: 'Szkoły od 20 os. · <span class="nowrap">159 / 139 zł</span> — Wyjątkowa integracja klasowa od 20:00 do 9:00 z kolacją i śniadaniem w cenie.',
+          img: 'assets/photos/strefa-trampolin-atrakcje.webp',
+          pos: 'center center'
+        },
+        {
+          title: 'NOCOWANKA ANDRZEJKOWA',
+          desc: '28–29.11 · Brak wolnych miejsc — Magiczna noc wróżb i wyzwań w Max Fun wyprzedana! Zapisz dziecko na Mikołajki.',
+          img: 'assets/photos/strefa-bawialni.webp',
+          pos: 'center center'
+        }
+      ];
+
+      let activeIdx = 1;
+      const trackEl = document.getElementById('nocCarouselTrack');
+      const dotsEl = document.getElementById('nocCarouselDots');
+      const prevBtn = document.getElementById('nocPrevBtn');
+      const nextBtn = document.getElementById('nocNextBtn');
+
+      function getVisibleCount() {
+        if (window.innerWidth <= 580) return 1;
+        if (window.innerWidth <= 960) return 2;
+        return 4;
+      }
+
+      function renderCarousel() {
+        if (!trackEl || !dotsEl) return;
+        const count = getVisibleCount();
+        const total = nocEvents.length;
+        const offset = count === 4 ? -1 : 0;
+        const indices = [];
+        for (let i = 0; i < count; i++) {
+          indices.push((activeIdx + offset + i + total) % total);
+        }
+
+        trackEl.innerHTML = indices
+          .map((idx) => {
+            const item = nocEvents[idx];
+            const isActive = idx === activeIdx;
+            return `
+              <article class="activity-card ${isActive ? 'is-active' : ''}" data-idx="${idx}" tabindex="0" role="button" aria-pressed="${isActive}">
+                <div class="activity-thumb">
+                  <img src="${item.img}" alt="${item.title}" style="object-position: ${item.pos};" loading="lazy" />
+                </div>
+                <h3 class="activity-title">${item.title}</h3>
+                <p class="activity-desc">${item.desc}</p>
+              </article>
+            `;
+          })
+          .join('');
+
+        dotsEl.innerHTML = nocEvents
+          .map(
+            (item, idx) =>
+              `<button type="button" class="carousel-dot ${idx === activeIdx ? 'is-active' : ''}" data-idx="${idx}" aria-label="${item.title}"></button>`
+          )
+          .join('');
+
+        trackEl.querySelectorAll('.activity-card').forEach((card) => {
+          card.addEventListener('click', () => {
+            activeIdx = Number(card.dataset.idx);
+            renderCarousel();
+          });
+          card.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter' || e.key === ' ') {
+              e.preventDefault();
+              activeIdx = Number(card.dataset.idx);
+              renderCarousel();
+            }
+          });
+        });
+
+        dotsEl.querySelectorAll('.carousel-dot').forEach((dot) => {
+          dot.addEventListener('click', () => {
+            activeIdx = Number(dot.dataset.idx);
+            renderCarousel();
+          });
+        });
+      }
+
+      prevBtn?.addEventListener('click', () => {
+        activeIdx = (activeIdx - 1 + nocEvents.length) % nocEvents.length;
+        renderCarousel();
+      });
+
+      nextBtn?.addEventListener('click', () => {
+        activeIdx = (activeIdx + 1) % nocEvents.length;
+        renderCarousel();
+      });
+
+      window.addEventListener('resize', renderCarousel);
+      renderCarousel();
+
+      // Pre-select event when booking CTA is clicked
+      const eventSelect = document.getElementById('nocEvent');
+      document.querySelectorAll('[data-select-event]').forEach((link) => {
+        link.addEventListener('click', () => {
+          if (eventSelect && link.dataset.selectEvent) {
+            eventSelect.value = link.dataset.selectEvent;
+          }
+        });
+      });
+
+      // Booking form handling
+      const bookingForm = document.getElementById('nocowankiBookingForm');
+      const formStatus = document.getElementById('nocFormStatus');
+
+      bookingForm?.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const name = document.getElementById('nocName')?.value.trim();
+        const contact = document.getElementById('nocContact')?.value.trim();
+        const selectedEvent = eventSelect?.value.trim();
+        const details = document.getElementById('nocDetails')?.value.trim();
+
+        if (!name || !contact || !selectedEvent || !details) {
+          formStatus.textContent = 'Uzupełnij proszę wszystkie pola zgłoszenia.';
+          return;
+        }
+
+        formStatus.textContent = `Dziękujemy, ${name}! Zgłoszenie na wydarzenie „${selectedEvent}” zostało przygotowane.`;
+        bookingForm.reset();
+      });
+    });
+  </script>
+</body>
+</html>

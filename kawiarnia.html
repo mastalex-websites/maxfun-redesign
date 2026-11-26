@@ -1,0 +1,1332 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Max Fun Cafe – Kawiarnia dla rodziców i dzieci | MAX FUN Olsztyn</title>
+  <meta name="description" content="Max Fun Cafe w Olsztynie – smaczna przerwa w świecie zabawy! Aromatyczna kawa z charakterem, ciasta, przekąski dla dzieci i dorosłych, wygodne fotele i widok na salę zabaw." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    /* ========================================================================
+       Scoped Creative Layout #3 Styles for kawiarnia.html
+       ======================================================================== */
+
+    section[id] {
+      scroll-margin-top: 76px;
+    }
+
+    /* Section 1: Sculptural Connected-Tile Bento Stage (Sky Cyan-Blue Canvas) */
+    .cafe-stage-section {
+      position: relative;
+      background: linear-gradient(180deg, var(--mf-sky-top) 0%, var(--mf-sky-mid) 58%, var(--mf-sky-bot) 100%);
+      color: var(--white);
+      overflow: hidden;
+    }
+
+    .cafe-stage-section .cloud {
+      z-index: 1;
+    }
+
+    .cafe-stage-section .cloud-1 {
+      width: 210px;
+      left: -115px;
+      top: 62px;
+      opacity: 0.54;
+    }
+
+    .cafe-stage-section .cloud-3 {
+      width: 195px;
+      right: -96px;
+      top: 46px;
+      opacity: 0.56;
+    }
+
+    .cafe-stage-section .cloud-4 {
+      width: 165px;
+      left: auto;
+      right: -94px;
+      top: auto;
+      bottom: 120px;
+      opacity: 0.4;
+      animation: cloudFloat 20s ease-in-out infinite reverse;
+    }
+
+    .cafe-stage-container {
+      position: relative;
+    }
+
+    .cafe-hero-grid {
+      position: relative;
+      z-index: 4;
+      display: grid;
+      grid-template-columns: 0.96fr 1.12fr;
+      gap: 40px;
+      align-items: center;
+      padding: 54px 0 64px;
+    }
+
+    /* Left Sculptural Interlocking Tile Mosaic */
+    .cafe-mosaic {
+      position: relative;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      align-items: stretch;
+      filter: drop-shadow(0 18px 30px rgba(17, 56, 120, 0.22));
+    }
+
+    .cafe-mosaic-col {
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+      position: relative;
+    }
+
+    .mosaic-tile {
+      position: relative;
+      z-index: 2;
+      border-radius: 32px;
+      overflow: hidden;
+      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .mosaic-tile:hover {
+      transform: translateY(-3px);
+    }
+
+    /* Photo tiles framed crisply in Pure White #ffffff */
+    .mosaic-tile--photo {
+      height: 248px;
+      padding: 7px;
+      background: #ffffff;
+    }
+
+    .mosaic-photo-inner {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      border-radius: 25px;
+      overflow: hidden;
+      background: #1b174f;
+    }
+
+    .mosaic-photo-inner img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.45s ease;
+    }
+
+    .mosaic-tile--photo:hover .mosaic-photo-inner img {
+      transform: scale(1.05);
+    }
+
+    .mosaic-photo-pill {
+      position: absolute;
+      left: 12px;
+      bottom: 12px;
+      display: inline-flex;
+      align-items: center;
+      padding: 6px 13px;
+      border-radius: 999px;
+      background: #1b174f;
+      color: #ffffff;
+      font-family: var(--font-body);
+      font-size: 11.5px;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      box-shadow: 0 6px 14px rgba(13, 10, 44, 0.36);
+    }
+
+    /* Top-right Deep Cosmic Navy #1b174f tile */
+    .mosaic-tile--navy {
+      height: 168px;
+      background: #1b174f;
+      color: #ffffff;
+      padding: 20px 18px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      gap: 10px;
+    }
+
+    /* Bottom-left Sunny Gold #ffcf29 tile */
+    .mosaic-tile--gold {
+      height: 168px;
+      background: #ffcf29;
+      color: #232245;
+      padding: 20px 18px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      gap: 10px;
+    }
+
+    .mosaic-tile-label {
+      font-family: var(--font-display);
+      font-size: 21px;
+      font-weight: 800;
+      line-height: 1.15;
+    }
+
+    .mosaic-tile--navy .mosaic-tile-label {
+      color: #ffffff;
+    }
+
+    .mosaic-tile--gold .mosaic-tile-label {
+      color: #232245;
+    }
+
+    /* Solid SVG Concave Corner-Bridge Connectors */
+    .mosaic-v-bridge {
+      width: 84px;
+      height: 48px;
+      margin: -16px auto;
+      position: relative;
+      z-index: 1;
+      pointer-events: none;
+      display: block;
+    }
+
+    .mosaic-h-bridge {
+      position: absolute;
+      left: calc(50% - 24px);
+      width: 48px;
+      height: 80px;
+      z-index: 1;
+      pointer-events: none;
+    }
+
+    .mosaic-h-bridge--top {
+      top: 44px;
+    }
+
+    .mosaic-h-bridge--bottom {
+      bottom: 44px;
+    }
+
+    /* Right Editorial Column */
+    .cafe-editorial {
+      position: relative;
+      z-index: 4;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      padding-top: 8px;
+    }
+
+    .cafe-hero-title {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: clamp(36px, 4.4vw, 52px);
+      line-height: 1.06;
+      letter-spacing: -0.015em;
+      color: #ffffff;
+      text-shadow: 0 4px 16px rgba(17, 68, 138, 0.24);
+      margin-bottom: 16px;
+    }
+
+    .cafe-hero-title span {
+      display: block;
+    }
+
+    .cafe-hero-desc,
+    .cafe-lead {
+      font-size: 15px;
+      line-height: 1.64;
+      color: rgba(255, 255, 255, 0.94);
+      font-weight: 600;
+      max-width: 465px;
+      margin-bottom: 24px;
+    }
+
+    /* Connected Organic Twin Tiles in Royal Purple #76198c */
+    .cafe-twin-tiles {
+      width: 100%;
+      margin-top: 30px;
+      display: flex;
+      align-items: stretch;
+      position: relative;
+      filter: drop-shadow(0 18px 30px rgba(17, 46, 108, 0.24));
+    }
+
+    .cafe-twin-left {
+      flex: 0 0 166px;
+      position: relative;
+      z-index: 2;
+      background: #76198c;
+      color: #ffffff;
+      border-radius: 28px;
+      padding: 18px 14px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+
+    .cafe-twin-stat {
+      font-family: var(--font-display);
+      font-size: 20px;
+      font-weight: 800;
+      line-height: 1.1;
+      color: #ffffff;
+      margin-bottom: 4px;
+      white-space: nowrap;
+    }
+
+    .cafe-twin-sub {
+      font-family: var(--font-display);
+      font-size: 14.5px;
+      font-weight: 800;
+      line-height: 1.15;
+      color: #ffffff;
+      letter-spacing: 0.01em;
+    }
+
+    .cafe-twin-bridge-h {
+      flex: 0 0 46px;
+      width: 46px;
+      height: 68px;
+      align-self: center;
+      margin: 0 -14px;
+      position: relative;
+      z-index: 1;
+      pointer-events: none;
+    }
+
+    .cafe-twin-bridge-v {
+      display: none;
+      width: 72px;
+      height: 44px;
+      margin: -14px auto;
+      position: relative;
+      z-index: 1;
+      pointer-events: none;
+    }
+
+    .cafe-twin-right {
+      flex: 1;
+      min-width: 0;
+      position: relative;
+      z-index: 2;
+      background: #76198c;
+      color: #ffffff;
+      border-radius: 28px;
+      padding: 18px 16px 18px 22px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .cafe-twin-right-copy {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .cafe-twin-hours {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 25px;
+      font-weight: 800;
+      line-height: 1.05;
+      color: #ffcf29;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .cafe-twin-hairline {
+      height: 1px;
+      width: 100%;
+      background: rgba(255, 255, 255, 0.24);
+      margin: 8px 0;
+    }
+
+    .cafe-twin-right-copy p {
+      font-size: 12.2px;
+      line-height: 1.45;
+      font-weight: 700;
+      color: rgba(255, 255, 255, 0.92);
+    }
+
+    .cafe-twin-diorama {
+      flex: 0 0 92px;
+      width: 92px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .cafe-twin-diorama img {
+      width: 100%;
+      height: auto;
+      filter: drop-shadow(0 8px 14px rgba(18, 4, 42, 0.35));
+    }
+
+    .wave-cafe-to-magenta svg {
+      height: 92px;
+    }
+
+    /* Section 2: Interactive Categorized Menu Max Fun Cafe (Vivid Magenta) */
+    .cafe-menu-section {
+      position: relative;
+      background: linear-gradient(180deg, #d81b7f 0%, #9d157b 100%);
+      padding-top: 52px;
+      overflow: hidden;
+    }
+
+    .cafe-menu-header {
+      text-align: center;
+      position: relative;
+      z-index: 3;
+      margin-bottom: 30px;
+    }
+
+    .cafe-menu-header .section-heading-playful {
+      margin-bottom: 10px;
+    }
+
+    .cafe-menu-lead {
+      max-width: 560px;
+      margin: 0 auto;
+      font-size: 15px;
+      line-height: 1.6;
+      font-weight: 700;
+      color: rgba(255, 255, 255, 0.92);
+    }
+
+    .cafe-pill-tabs {
+      position: relative;
+      z-index: 3;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 34px;
+    }
+
+    .cafe-pill-tab {
+      padding: 11px 22px;
+      border-radius: 999px;
+      background: #7d1162;
+      color: #ffffff;
+      font-family: var(--font-body);
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      box-shadow: 0 6px 14px rgba(58, 4, 42, 0.24);
+      transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .cafe-pill-tab:hover {
+      transform: translateY(-2px);
+      background: #670b50;
+    }
+
+    .cafe-pill-tab.is-active {
+      background: #fcb900;
+      color: #232245;
+      font-weight: 900;
+      box-shadow: 0 10px 22px rgba(50, 4, 34, 0.28);
+    }
+
+    .cafe-menu-grid {
+      position: relative;
+      z-index: 3;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+    }
+
+    .cafe-menu-card {
+      background: #ffffff;
+      color: #232245;
+      border-radius: 26px;
+      padding: 22px 24px;
+      box-shadow: 0 14px 28px rgba(64, 5, 45, 0.22);
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 16px;
+      transition: transform 0.22s ease, box-shadow 0.22s ease;
+    }
+
+    .cafe-menu-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 18px 34px rgba(50, 4, 36, 0.28);
+    }
+
+    .cafe-menu-card[hidden] {
+      display: none;
+    }
+
+    .cafe-menu-info h3 {
+      font-family: var(--font-display);
+      font-size: 19px;
+      font-weight: 800;
+      line-height: 1.22;
+      color: #232245;
+      margin-bottom: 5px;
+    }
+
+    .cafe-menu-info p {
+      font-size: 13.5px;
+      line-height: 1.56;
+      color: #525970;
+      font-weight: 600;
+    }
+
+    .cafe-tag {
+      flex-shrink: 0;
+      padding: 5px 13px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 900;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      white-space: nowrap;
+      margin-top: 2px;
+    }
+
+    .cafe-tag--bestseller {
+      background: #ffcf29;
+      color: #232245;
+    }
+
+    .cafe-tag--kids {
+      background: #31cdcf;
+      color: #0b2d38;
+    }
+
+    .cafe-tag--hot {
+      background: #ed1a85;
+      color: #ffffff;
+    }
+
+    .cafe-tag--decaf {
+      background: #76198c;
+      color: #ffffff;
+    }
+
+    .cafe-tag--seasonal {
+      background: #279be9;
+      color: #ffffff;
+    }
+
+    .mf-fold-wrap[hidden] {
+      display: none;
+    }
+
+    .cafe-menu-section .mf-fold-wrap {
+      position: relative;
+      z-index: 3;
+      margin-top: 26px;
+    }
+
+    .cafe-menu-note {
+      position: relative;
+      z-index: 3;
+      max-width: 720px;
+      margin: 28px auto 52px;
+      text-align: center;
+      font-size: 13.5px;
+      line-height: 1.6;
+      font-weight: 700;
+      color: rgba(255, 255, 255, 0.92);
+    }
+
+    .ridge-to-relax svg {
+      height: 82px;
+    }
+
+    /* Section 3: Relaks podczas zabawy (Royal Purple) */
+    .cafe-relax-section {
+      padding-top: 48px;
+    }
+
+    .cafe-relax-cta {
+      margin-top: 28px;
+      padding-left: 66px;
+    }
+
+    /* Responsive Breakpoints */
+    @media (max-width: 1220px) {
+      .cafe-stage-section .cloud {
+        display: none;
+      }
+    }
+
+    @media (max-width: 960px) {
+      .cafe-twin-diorama,
+      .hero-visual,
+      .tribe-visual,
+      .cloud {
+        display: none !important;
+      }
+
+      .cafe-hero-grid {
+        grid-template-columns: 1fr;
+        gap: 34px;
+        padding: 48px 0 54px;
+      }
+
+      .cafe-mosaic {
+        max-width: 480px;
+        width: 100%;
+        margin: 0 auto;
+      }
+
+      .cafe-editorial {
+        align-items: center;
+        text-align: center;
+        max-width: 560px;
+        margin: 0 auto;
+        padding-top: 0;
+      }
+
+      .cafe-hero-title {
+        font-size: clamp(36px, 4.4vw, 52px);
+      }
+
+      .cafe-hero-desc,
+      .cafe-lead {
+        max-width: 520px;
+        margin-left: auto;
+        margin-right: auto;
+        text-align: center;
+      }
+
+      .cafe-twin-tiles {
+        text-align: center;
+        justify-content: center;
+      }
+
+      .cafe-twin-right {
+        justify-content: center;
+        text-align: center;
+        padding: 18px 20px;
+      }
+
+      .cafe-twin-right-copy {
+        text-align: center;
+      }
+
+      .cafe-menu-card {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 10px;
+      }
+
+      .cafe-menu-info {
+        text-align: center;
+      }
+
+      .cafe-relax-section .tribe-content {
+        text-align: center;
+      }
+
+      .cafe-relax-cta {
+        padding-left: 0;
+        display: flex;
+        justify-content: center;
+      }
+    }
+
+    @media (max-width: 720px) {
+      .cafe-menu-grid {
+        grid-template-columns: 1fr;
+        max-width: 560px;
+        margin: 0 auto;
+      }
+    }
+
+    @media (max-width: 580px) {
+      .cafe-hero-grid {
+        padding: 40px 0 46px;
+        gap: 28px;
+      }
+
+      .cafe-mosaic {
+        gap: 12px;
+      }
+
+      .mosaic-tile {
+        border-radius: 24px;
+      }
+
+      .mosaic-tile--photo {
+        height: 196px;
+        padding: 6px;
+      }
+
+      .mosaic-photo-inner {
+        border-radius: 19px;
+      }
+
+      .mosaic-tile--navy,
+      .mosaic-tile--gold {
+        height: 138px;
+        padding: 14px 12px;
+        gap: 7px;
+      }
+
+      .mosaic-tile-label {
+        font-size: 17px;
+      }
+
+      .mosaic-photo-pill {
+        left: 8px;
+        bottom: 8px;
+        padding: 5px 10px;
+        font-size: 10.5px;
+      }
+
+      .mosaic-v-bridge {
+        width: 58px;
+        height: 44px;
+        margin: -16px auto;
+      }
+
+      .mosaic-h-bridge {
+        left: calc(50% - 22px);
+        width: 44px;
+        height: 58px;
+      }
+
+      .mosaic-h-bridge--top {
+        top: 38px;
+      }
+
+      .mosaic-h-bridge--bottom {
+        bottom: 38px;
+      }
+
+      .cafe-twin-tiles {
+        flex-direction: column;
+        margin-top: 24px;
+      }
+
+      .cafe-twin-left {
+        flex: none;
+        width: 100%;
+        padding: 16px 20px;
+      }
+
+      .cafe-twin-bridge-h {
+        display: none;
+      }
+
+      .cafe-twin-bridge-v {
+        display: block;
+      }
+
+      .cafe-twin-right {
+        padding: 18px;
+      }
+
+      .cafe-pill-tab {
+        padding: 9px 16px;
+        font-size: 12px;
+      }
+
+      .cafe-menu-card {
+        padding: 18px;
+        flex-direction: column;
+        gap: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- TOP NAVIGATION -->
+  <header class="site-header" id="top">
+    <div class="header-top-stripe"></div>
+    <div class="container header-inner">
+      <a href="index.html" class="logo-tab" aria-label="MAX FUN – Planeta Zabawy">
+        <img src="assets/photos/max-fun-logo-alpha.webp" alt="MAX FUN Logo" class="logo-img" />
+        <span class="logo-sub">PLANETA ZABAWY</span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Główna nawigacja">
+        <a href="index.html" class="nav-link">START</a>
+        <a href="atrakcje.html" class="nav-link">ATRAKCJE</a>
+        <a href="cennik.html" class="nav-link">CENNIK</a>
+        <div class="nav-dropdown">
+          <button type="button" class="nav-link nav-dropdown-trigger" aria-expanded="false">
+            <span>OFERTA</span>
+            <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </button>
+          <div class="nav-dropdown-menu">
+            <a href="urodziny.html">Oferta Urodzinowa</a>
+            <a href="grupy.html">Oferta Grupowa &amp; Mikołajkowa</a>
+            <a href="nocowanki.html">Nocowanki i Warsztaty <span class="nav-badge-new">NOWE</span></a>
+          </div>
+        </div>
+        <a href="kawiarnia.html" class="nav-link active">KAWIARNIA</a>
+        <a href="kontakt.html" class="nav-link">KONTAKT</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Otwórz menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         SECTION 1: SCULPTURAL CONNECTED-TILE BENTO STAGE
+    ========================================================== -->
+    <section class="cafe-stage-section">
+      <!-- Subtle Outer-Edge Floating Clouds -->
+      <svg class="cloud cloud-1" viewBox="0 0 220 90" aria-hidden="true">
+        <path d="M35 80h150a25 25 0 0 0 4-49.7A38 38 0 0 0 116 18a32 32 0 0 0-56 17.5A24 24 0 0 0 35 80Z" fill="#ffffff"/>
+      </svg>
+      <svg class="cloud cloud-3" viewBox="0 0 160 64" aria-hidden="true">
+        <path d="M22 58h116a18 18 0 0 0 2-35.8A27 27 0 0 0 86 12a22 22 0 0 0-40 12A18 18 0 0 0 22 58Z" fill="#ffffff"/>
+      </svg>
+      <svg class="cloud cloud-4" viewBox="0 0 140 58" aria-hidden="true">
+        <path d="M20 52h100a16 16 0 0 0 2-31.8A24 24 0 0 0 74 10a20 20 0 0 0-35 10A16 16 0 0 0 20 52Z" fill="#ffffff"/>
+      </svg>
+
+      <div class="container cafe-stage-container">
+        <div class="cafe-hero-grid">
+          <!-- Left Sculptural Interlocking Tile Mosaic -->
+          <div class="cafe-mosaic">
+            <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+              <defs>
+                <linearGradient id="bridgeWhiteToNavy" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="33%" stop-color="#ffffff" />
+                  <stop offset="67%" stop-color="#1b174f" />
+                </linearGradient>
+                <linearGradient id="bridgeWhiteToGold" x1="0%" y1="0%" x2="0%" y2="100%">
+                  <stop offset="33%" stop-color="#ffffff" />
+                  <stop offset="67%" stop-color="#ffcf29" />
+                </linearGradient>
+                <linearGradient id="bridgeNavyToWhite" x1="0%" y1="0%" x2="0%" y2="100%">
+                  <stop offset="33%" stop-color="#1b174f" />
+                  <stop offset="67%" stop-color="#ffffff" />
+                </linearGradient>
+                <linearGradient id="bridgeGoldToWhite" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="33%" stop-color="#ffcf29" />
+                  <stop offset="67%" stop-color="#ffffff" />
+                </linearGradient>
+              </defs>
+            </svg>
+
+            <!-- Horizontal Concave Connector: Top Pair -->
+            <svg class="mosaic-h-bridge mosaic-h-bridge--top" viewBox="0 0 48 72" preserveAspectRatio="none" aria-hidden="true">
+              <path d="M0,0 L16,0 C16,18 32,18 32,0 L48,0 L48,72 L32,72 C32,54 16,54 16,72 L0,72 Z" fill="url(#bridgeWhiteToNavy)" />
+            </svg>
+
+            <!-- Horizontal Concave Connector: Bottom Pair -->
+            <svg class="mosaic-h-bridge mosaic-h-bridge--bottom" viewBox="0 0 48 72" preserveAspectRatio="none" aria-hidden="true">
+              <path d="M0,0 L16,0 C16,18 32,18 32,0 L48,0 L48,72 L32,72 C32,54 16,54 16,72 L0,72 Z" fill="url(#bridgeGoldToWhite)" />
+            </svg>
+
+            <!-- Column 1: Tall Photo Tile + Sunny Gold Tile -->
+            <div class="cafe-mosaic-col">
+              <div class="mosaic-tile mosaic-tile--photo" data-lightbox-src="assets/photos/max-fun-cafe-1.webp" data-lightbox-caption="Max Fun Cafe – przytulna kawiarnia z kolorowymi fotelami i widokiem na salę zabaw w Olsztynie" data-lightbox-group="kawiarnia" role="button" tabindex="0" aria-label="Powiększ zdjęcie: Max Fun Cafe">
+                <div class="mosaic-photo-inner">
+                  <img src="assets/photos/max-fun-cafe-1.webp" alt="Max Fun Cafe – przytulna kawiarnia z kolorowymi fotelami i widokiem na salę zabaw w Olsztynie" />
+                  <span class="mosaic-photo-pill">Max Fun Cafe</span>
+                </div>
+              </div>
+
+              <svg class="mosaic-v-bridge" viewBox="0 0 76 48" preserveAspectRatio="none" aria-hidden="true">
+                <path d="M0,0 L0,16 C18,16 18,32 0,32 L0,48 L76,48 L76,32 C58,32 58,16 76,16 L76,0 Z" fill="url(#bridgeWhiteToGold)" />
+              </svg>
+
+              <div class="mosaic-tile mosaic-tile--gold">
+                <span class="mosaic-tile-label">Świeże ciasta i przekąski</span>
+              </div>
+            </div>
+
+            <!-- Column 2: Deep Cosmic Navy Tile + Tall Photo Tile -->
+            <div class="cafe-mosaic-col">
+              <div class="mosaic-tile mosaic-tile--navy">
+                <span class="mosaic-tile-label">Kawa z charakterem</span>
+              </div>
+
+              <svg class="mosaic-v-bridge" viewBox="0 0 76 48" preserveAspectRatio="none" aria-hidden="true">
+                <path d="M0,0 L0,16 C18,16 18,32 0,32 L0,48 L76,48 L76,32 C58,32 58,16 76,16 L76,0 Z" fill="url(#bridgeNavyToWhite)" />
+              </svg>
+
+              <div class="mosaic-tile mosaic-tile--photo" data-lightbox-src="assets/photos/strefa-bilarddart-1.webp" data-lightbox-caption="Strefa Bilard i Dart tuż obok kawiarni Max Fun Cafe" data-lightbox-group="kawiarnia" role="button" tabindex="0" aria-label="Powiększ zdjęcie: Bilard i Dart obok Max Fun Cafe">
+                <div class="mosaic-photo-inner">
+                  <img src="assets/photos/strefa-bilarddart-1.webp" alt="Strefa Bilard i Dart tuż obok kawiarni Max Fun Cafe" />
+                  <span class="mosaic-photo-pill">Bilard &amp; Dart obok</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Editorial Column -->
+          <div class="cafe-editorial">
+            <h1 class="cafe-hero-title">
+              <span>Smaczna Przerwa w</span>
+              <span>Świecie Zabawy</span>
+            </h1>
+            <p class="cafe-hero-desc cafe-lead">
+              Zabawa zabawą, ale coś dobrego trzeba zjeść! W Max Fun Cafe czeka na Ciebie kawa z charakterem, ciasta i przekąski, które zadowolą każde podniebienie – od malucha po dorosłego smakosza.
+            </p>
+            <a href="#menu-cafe" class="btn-pill btn-yellow">
+              <span>ZOBACZ MENU</span>
+              <span class="btn-circle-icon" aria-hidden="true">
+                <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+              </span>
+            </a>
+
+            <!-- Connected Organic Twin Tiles in Rich Royal Purple #76198c -->
+            <div class="cafe-twin-tiles">
+              <div class="cafe-twin-left">
+                <strong class="cafe-twin-stat">2 opiekunów</strong>
+                <span class="cafe-twin-sub">Wejście GRATIS</span>
+              </div>
+
+              <!-- Horizontal Organic Neck Connector (Desktop / Tablet) -->
+              <svg class="cafe-twin-bridge-h" viewBox="0 0 46 68" preserveAspectRatio="none" aria-hidden="true">
+                <path d="M0,0 L14,0 C14,18 32,18 32,0 L46,0 L46,68 L32,68 C32,50 14,50 14,68 L0,68 Z" fill="#76198c" />
+              </svg>
+
+              <!-- Vertical Organic Neck Connector (Mobile <= 580px) -->
+              <svg class="cafe-twin-bridge-v" viewBox="0 0 72 44" preserveAspectRatio="none" aria-hidden="true">
+                <path d="M0,0 L0,14 C18,14 18,30 0,30 L0,44 L72,44 L72,30 C54,30 54,14 72,14 L72,0 Z" fill="#76198c" />
+              </svg>
+
+              <div class="cafe-twin-right">
+                <div class="cafe-twin-right-copy">
+                  <strong class="cafe-twin-hours nowrap">9:00 – 21:00</strong>
+                  <div class="cafe-twin-hairline" aria-hidden="true"></div>
+                  <p>Codziennie w Max Fun Cafe · wygodne fotele i widok na salę</p>
+                </div>
+                <div class="cafe-twin-diorama">
+                  <img src="assets/illustrations/contact-diorama.png" alt="Miniaturowa wyspa Planety Zabawy Max Fun z kawiarnią" />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Smooth Rolling Wave Transition into Vivid Magenta #d81b7f -->
+      <div class="wave-divider wave-cafe-to-magenta" aria-hidden="true">
+        <svg viewBox="0 0 1440 106" preserveAspectRatio="none">
+          <path d="M0,56 C260,104 540,14 880,62 C1140,98 1320,38 1440,52 L1440,106 L0,106 Z" fill="#e6268c" opacity="0.45"></path>
+          <path d="M0,74 C310,20 620,102 960,52 C1180,20 1340,66 1440,48 L1440,106 L0,106 Z" fill="#d81b7f"></path>
+        </svg>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 2: INTERACTIVE CATEGORIZED MENU MAX FUN CAFE
+    ========================================================== -->
+    <section class="cafe-menu-section" id="menu-cafe">
+      <div class="container">
+        <div class="cafe-menu-header">
+          <h2 class="section-heading-playful">Menu Max Fun Cafe</h2>
+          <p class="cafe-menu-lead">
+            Odpocznij, zjedz coś dobrego i wróć do zabawy z nową energią!
+          </p>
+        </div>
+
+        <!-- Interactive Solid Pill Filter Tabs -->
+        <div class="cafe-pill-tabs" id="cafeMenuTabs" role="tablist" aria-label="Kategorie menu Max Fun Cafe">
+          <button type="button" class="cafe-pill-tab is-active" data-category="all" role="tab" aria-selected="true">Wszystkie</button>
+          <button type="button" class="cafe-pill-tab" data-category="hot" role="tab" aria-selected="false">Kawy i Gorące</button>
+          <button type="button" class="cafe-pill-tab" data-category="cold" role="tab" aria-selected="false">Zimne i Soki</button>
+          <button type="button" class="cafe-pill-tab" data-category="sweets" role="tab" aria-selected="false">Ciasta i Desery</button>
+          <button type="button" class="cafe-pill-tab" data-category="snacks" role="tab" aria-selected="false">Przekąski</button>
+        </div>
+
+        <!-- 2-Column Solid Pure White Rounded Menu Cards -->
+        <div class="cafe-menu-grid" id="cafeMenuGrid" aria-live="polite">
+          <!-- Kawy i Gorące -->
+          <article class="cafe-menu-card" data-category="hot">
+            <div class="cafe-menu-info">
+              <h3>Cappuccino</h3>
+              <p>Aksamitne espresso ze świeżo mielonych ziaren zwieńczone gęstą, kremową pianką mleczną.</p>
+            </div>
+            <span class="cafe-tag cafe-tag--bestseller">Bestseller</span>
+          </article>
+
+          <article class="cafe-menu-card" data-category="hot">
+            <div class="cafe-menu-info">
+              <h3>Caffè Latte Macchiato</h3>
+              <p>Delikatna, warstwowa kawa mleczna — klasyczna lub z dodatkiem wybranego syropu smakowego.</p>
+            </div>
+            <span class="cafe-tag cafe-tag--bestseller">Bestseller</span>
+          </article>
+
+          <article class="cafe-menu-card" data-category="hot">
+            <div class="cafe-menu-info">
+              <h3><span class="nowrap">Espresso / Americano</span></h3>
+              <p>Intensywne espresso na szybki zastrzyk energii lub łagodne americano na długą chwilę relaksu.</p>
+            </div>
+            <span class="cafe-tag cafe-tag--hot">Na ciepło</span>
+          </article>
+
+          <article class="cafe-menu-card" data-category="hot">
+            <div class="cafe-menu-info">
+              <h3>Gorąca czekolada z bitą śmietaną</h3>
+              <p>Gęsta, aromatyczna czekolada na ciepłym mleku — słodki faworyt małych i dużych gości.</p>
+            </div>
+            <span class="cafe-tag cafe-tag--kids">Dla dzieci</span>
+          </article>
+
+          <article class="cafe-menu-card" data-category="hot" hidden>
+            <div class="cafe-menu-info">
+              <h3>Babyccino</h3>
+              <p>Ciepła, puszysta pianka mleczna posypana kakao — pierwsza „kawka” dla najmłodszych odkrywców.</p>
+            </div>
+            <span class="cafe-tag cafe-tag--decaf">Bez kofeiny</span>
+          </article>
+
+          <article class="cafe-menu-card" data-category="hot" hidden>
+            <div class="cafe-menu-info">
+              <h3>Herbaty klasyczne i owocowe</h3>
+              <p>Rozgrzewające napary z miodem, cytryną lub nutą soczystych owoców — idealne po zabawie.</p>
+            </div>
+            <span class="cafe-tag cafe-tag--decaf">Bez kofeiny</span>
+          </article>
+
+          <!-- Zimne i Soki -->
+          <article class="cafe-menu-card" data-category="cold" hidden>
+            <div class="cafe-menu-info">
+              <h3>Kawa mrożona (Iced Latte)</h3>
+              <p>Schłodzone espresso z zimnym mlekiem i kostkami lodu — orzeźwienie w ciepłe popołudnia.</p>
+            </div>
+            <span class="cafe-tag cafe-tag--seasonal">Sezonowe</span>
+          </article>
+
+          <article class="cafe-menu-card" data-category="cold" hidden>
+            <div class="cafe-menu-info">
+              <h3>Orzeźwiająca lemoniada cytrusowa</h3>
+              <p>Świeży, lekko musujący napój na bazie cytrusów i mięty — gasi pragnienie po skokach na trampolinach.</p>
+            </div>
+            <span class="cafe-tag cafe-tag--seasonal">Sezonowe</span>
+          </article>
+
+          <article class="cafe-menu-card" data-category="cold" hidden>
+            <div class="cafe-menu-info">
+              <h3>Soki owocowe i nektary</h3>
+              <p>Jabłkowy, pomarańczowy lub wieloowocowy — naturalna dawka witamin dla małych zdobywców zjeżdżalni.</p>
+            </div>
+            <span class="cafe-tag cafe-tag--kids">Dla dzieci</span>
+          </article>
+
+          <article class="cafe-menu-card" data-category="cold" hidden>
+            <div class="cafe-menu-info">
+              <h3>Woda mineralna i napoje chłodzące</h3>
+              <p>Woda gazowana i niegazowana w poręcznych butelkach z ustnikiem lub zakrętką oraz napoje zimne.</p>
+            </div>
+            <span class="cafe-tag cafe-tag--decaf">Bez kofeiny</span>
+          </article>
+
+          <!-- Ciasta i Desery -->
+          <article class="cafe-menu-card" data-category="sweets" hidden>
+            <div class="cafe-menu-info">
+              <h3>Ciasto <span class="nowrap">dnia / Domowa</span> szarlotka</h3>
+              <p>Świeże wypieki do popołudniowej kawy — zapytaj przy ladzie o dzisiejsze ciasta z witryny.</p>
+            </div>
+            <span class="cafe-tag cafe-tag--bestseller">Bestseller</span>
+          </article>
+
+          <article class="cafe-menu-card" data-category="sweets" hidden>
+            <div class="cafe-menu-info">
+              <h3>Kremowy sernik</h3>
+              <p>Delikatny, puszysty sernik, który perfekcyjnie komponuje się z filiżanką cappuccino lub latte.</p>
+            </div>
+            <span class="cafe-tag cafe-tag--bestseller">Bestseller</span>
+          </article>
+
+          <article class="cafe-menu-card" data-category="sweets" hidden>
+            <div class="cafe-menu-info">
+              <h3>Gofry z ulubionymi dodatkami</h3>
+              <p>Chrupiące, pachnące gofry z cukrem pudrem, bitą śmietaną lub słodką polewą.</p>
+            </div>
+            <span class="cafe-tag cafe-tag--hot">Na ciepło</span>
+          </article>
+
+          <article class="cafe-menu-card" data-category="sweets" hidden>
+            <div class="cafe-menu-info">
+              <h3>Muffinki, babeczki i desery lodowe</h3>
+              <p>Miękkie muffinki czekoladowe i owocowe oraz kolorowe lody uwielbiane przez wszystkich maluchów.</p>
+            </div>
+            <span class="cafe-tag cafe-tag--kids">Dla dzieci</span>
+          </article>
+
+          <!-- Przekąski -->
+          <article class="cafe-menu-card" data-category="snacks" hidden>
+            <div class="cafe-menu-info">
+              <h3>Chrupiące tosty na ciepło</h3>
+              <p>Złociste tosty z ciągnącym się serem lub szynką i serem — szybki posiłek, który dodaje energii do zabawy.</p>
+            </div>
+            <span class="cafe-tag cafe-tag--hot">Na ciepło</span>
+          </article>
+
+          <article class="cafe-menu-card" data-category="snacks" hidden>
+            <div class="cafe-menu-info">
+              <h3>Zapiekanki i przekąski z pieca</h3>
+              <p>Ciepła, sycąca przekąska idealna dla starszych dzieci i rodziców podczas kilkugodzinnej wizyty.</p>
+            </div>
+            <span class="cafe-tag cafe-tag--hot">Na ciepło</span>
+          </article>
+
+          <article class="cafe-menu-card" data-category="snacks" hidden>
+            <div class="cafe-menu-info">
+              <h3>Musy owocowe, paluszki i chrupki</h3>
+              <p>Lekkie, wygodne przekąski dla najmłodszych — w sam raz na krótką przerwę bez odrywania się od przygody.</p>
+            </div>
+            <span class="cafe-tag cafe-tag--kids">Dla dzieci</span>
+          </article>
+
+          <article class="cafe-menu-card" data-category="snacks" hidden>
+            <div class="cafe-menu-info">
+              <h3>Popcorn i chrupiące przekąski</h3>
+              <p>Świetny dodatek do wspólnej przerwy przy stoliku albo rodzinnej partyjki w strefie Bilard &amp; Dart.</p>
+            </div>
+            <span class="cafe-tag cafe-tag--bestseller">Bestseller</span>
+          </article>
+        </div>
+
+        <div class="mf-fold-wrap" id="cafeExpandMenuWrap">
+          <button type="button" id="cafeExpandMenuBtn" class="mf-fold-trigger mf-fold-trigger--light" aria-expanded="false" aria-controls="cafeMenuGrid">Rozwiń pełne menu (18 pozycji)</button>
+        </div>
+
+        <p class="cafe-menu-note">
+          Aktualny cennik menu dostępny jest przy ladzie Max Fun Cafe. Dla opiekunów grup zorganizowanych kawa GRATIS!
+        </p>
+      </div>
+
+      <!-- Silhouette Ridge Transition into Royal Purple #76198c -->
+      <div class="silhouette-ridge ridge-to-relax" aria-hidden="true">
+        <svg viewBox="0 0 1440 88" preserveAspectRatio="none">
+          <path d="M0,48 Q220,14 480,44 T940,36 T1280,50 T1440,30 L1440,88 L0,88 Z" fill="#76198c" />
+          <g fill="#76198c">
+            <path d="M120,44 L134,20 L148,44 Z" />
+            <path d="M154,40 L166,24 L178,40 Z" />
+            <path d="M990,42 L1016,14 L1042,42 Z" />
+            <path d="M1270,44 L1284,22 L1298,44 Z" />
+          </g>
+        </svg>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 3: RELAKS PODCZAS ZABAWY (Royal Purple #76198c -> #561578)
+    ========================================================== -->
+    <section class="tribe-section cafe-relax-section" id="relaks">
+      <svg class="section-dotted-arc arc-tribe" viewBox="0 0 1200 420" fill="none" aria-hidden="true">
+        <path d="M-40 320 C 260 40, 740 420, 1240 110" stroke="rgba(255,255,255,0.16)" stroke-width="2" stroke-dasharray="6 8" />
+      </svg>
+
+      <div class="container tribe-grid">
+        <div class="tribe-visual">
+          <div class="mascot-wrap">
+            <img src="assets/illustrations/mascot-explorer.png" alt="Odkrywca Planety Zabawy Max Fun z goglami VR i małym robotem" class="mascot-img" />
+            <div class="mascot-shadow" aria-hidden="true"></div>
+          </div>
+        </div>
+
+        <div class="tribe-content">
+          <h2 class="section-heading-playful">Relaks podczas zabawy</h2>
+
+          <ol class="steps-list">
+            <li class="step-item">
+              <div class="step-badge badge-cyan">1</div>
+              <div class="step-text">
+                <h3>Wygodne fotele z widokiem na bawialnię</h3>
+                <p>Odpocznij przy aromatycznej kawie, mając cały czas na oku bawiące się dzieci.</p>
+              </div>
+            </li>
+
+            <li class="step-item">
+              <div class="step-badge badge-yellow">2</div>
+              <div class="step-text">
+                <h3>Strefa Bilard &amp; Dart tuż obok</h3>
+                <p>Dwa nowoczesne stoły bilardowe i elektroniczny dart dla rodziców i starszaków.</p>
+              </div>
+            </li>
+
+            <li class="step-item">
+              <div class="step-badge badge-magenta">3</div>
+              <div class="step-text">
+                <h3>Poczęstunek w lożach urodzinowych</h3>
+                <p>Przekąski, owoce i napoje serwowane również podczas przyjęć w zarezerwowanych lożach.</p>
+              </div>
+            </li>
+          </ol>
+
+          <div class="cafe-relax-cta">
+            <a href="urodziny.html" class="btn-pill btn-yellow">
+              <span>ZOBACZ OFERTĘ URODZIN</span>
+              <span class="btn-circle-icon" aria-hidden="true">
+                <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+              </span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Rolling Wave into Shared Electric Blue Footer -->
+      <div class="wave-divider wave-to-footer" aria-hidden="true">
+        <svg viewBox="0 0 1440 84" preserveAspectRatio="none">
+          <path d="M0,18 C360,92 840,-12 1440,56 L1440,84 L0,84 Z" fill="#258ae0"></path>
+        </svg>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       SECTION 9: FOOTER (Electric Blue Wave Footer)
+  ========================================================== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="footer-logo-link">
+          <img src="assets/photos/max-fun-logo-alpha.webp" alt="MAX FUN Logo" class="footer-logo-img" />
+        </a>
+        <p class="footer-tagline">Planeta Zabawy w Olsztynie — automaty, trampoliny, VR, gokarty i kawiarnia dla całej rodziny.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>NAWIGACJA</h4>
+        <ul>
+          <li><a href="atrakcje.html">Atrakcje</a></li>
+          <li><a href="cennik.html">Cennik i bilety</a></li>
+          <li><a href="urodziny.html">Oferta urodzinowa</a></li>
+          <li><a href="grupy.html">Oferta grupowa</a></li>
+          <li><a href="nocowanki.html">Nocowanki i warsztaty</a></li>
+          <li><a href="kawiarnia.html">Max Fun Cafe</a></li>
+          <li><a href="kontakt.html">Kontakt i regulaminy</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>KONTAKT</h4>
+        <ul class="footer-contact-list">
+          <li>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <span><span class="nowrap"><a href="tel:+48536435685">536 435 685</a> /</span> <a href="tel:+48730332282" class="nowrap">730 332 282</a></span>
+          </li>
+          <li>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            <a href="mailto:urodziny.olsztyn@maxfun.pl">urodziny.olsztyn@maxfun.pl</a>
+          </li>
+          <li>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span>ul. Juliana Tuwima 25, 10-747 Olsztyn<br />(Górny parking Leroy Merlin)</span>
+          </li>
+          <li>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            <span>Pon – Nd: <span class="nowrap">9:00 – 21:00</span></span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>DOŁĄCZ DO NAS</h4>
+        <div class="social-row">
+          <a href="https://maxfun.pl/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="https://maxfun.pl/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <a href="https://maps.google.com/?q=Juliana+Tuwima+25,+10-747+Olsztyn" target="_blank" rel="noopener noreferrer" aria-label="Google Maps">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </a>
+        </div>
+        <div class="footer-docs">
+          <a href="kontakt.html#regulaminy">Regulaminy do pobrania</a>
+          <a href="kontakt.html#regulaminy">Formularz zgody rodzica</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <span>&copy; 2026 MAX FUN – Planeta Zabawy Olsztyn</span>
+        <div class="footer-legal">
+          <a href="https://maxfun.pl/" target="_blank" rel="noopener noreferrer">Regulamin</a>
+          <a href="https://maxfun.pl/" target="_blank" rel="noopener noreferrer">Polityka prywatności</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const tabs = document.querySelectorAll('#cafeMenuTabs .cafe-pill-tab');
+      const cards = Array.from(document.querySelectorAll('#cafeMenuGrid .cafe-menu-card'));
+      const expandWrap = document.getElementById('cafeExpandMenuWrap');
+      const expandBtn = document.getElementById('cafeExpandMenuBtn');
+      const INITIAL_ALL_COUNT = 4;
+      let selectedCategory = 'all';
+      let isAllExpanded = false;
+
+      function updateMenuView() {
+        const isAll = selectedCategory === 'all';
+
+        cards.forEach((card, index) => {
+          if (isAll) {
+            card.hidden = !isAllExpanded && index >= INITIAL_ALL_COUNT;
+          } else {
+            card.hidden = card.dataset.category !== selectedCategory;
+          }
+        });
+
+        if (expandWrap && expandBtn) {
+          expandWrap.hidden = !isAll;
+          expandBtn.hidden = !isAll;
+          expandBtn.setAttribute('aria-expanded', String(isAllExpanded));
+          expandBtn.classList.toggle('is-open', isAllExpanded);
+          expandBtn.textContent = isAllExpanded
+            ? 'Zwiń pełne menu'
+            : `Rozwiń pełne menu (${cards.length} pozycji)`;
+        }
+      }
+
+      tabs.forEach((tab) => {
+        tab.addEventListener('click', () => {
+          selectedCategory = tab.dataset.category || 'all';
+
+          tabs.forEach((btn) => {
+            const isActive = btn === tab;
+            btn.classList.toggle('is-active', isActive);
+            btn.setAttribute('aria-selected', String(isActive));
+          });
+
+          updateMenuView();
+        });
+      });
+
+      expandBtn?.addEventListener('click', () => {
+        isAllExpanded = !isAllExpanded;
+        updateMenuView();
+      });
+
+      document.querySelectorAll('[data-lightbox-src][role="button"]').forEach((tile) => {
+        tile.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            tile.click();
+          }
+        });
+      });
+
+      updateMenuView();
+    });
+  </script>
+</body>
+</html>

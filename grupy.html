@@ -1,0 +1,1438 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Oferta Grupowa i Pakiet Mikołajkowy | MAX FUN – Planeta Zabawy Olsztyn</title>
+  <meta name="description" content="Oferta dla grup zorganizowanych od 15 osób (szkoły, przedszkola, wycieczki) od 40,50 zł/os. bez limitu czasu oraz Pakiet Mikołajkowy 69 zł/os. w MAX FUN Olsztyn." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    /* ========================================================================
+       Scoped KidCamp Reference Grammar Styles for grupy.html
+       ======================================================================== */
+
+    /* Hero: Left-aligned ref_1 proportions & clear cloud offset */
+    .grp-hero .hero-grid {
+      grid-template-columns: 1.06fr 1.1fr;
+    }
+
+    .grp-hero .hero-content {
+      text-align: left;
+    }
+
+    .grp-hero .cloud-1 {
+      left: -120px;
+      top: 185px;
+    }
+
+    .grp-hero .hero-title-top {
+      color: #ffffff;
+      font-size: clamp(28px, 3.3vw, 37px);
+      line-height: 1.06;
+    }
+
+    .grp-hero .hero-title-main {
+      color: #ffffff;
+      font-size: clamp(44px, 5.4vw, 66px);
+      line-height: 0.96;
+      white-space: nowrap;
+    }
+
+    .grp-hero .hero-subtitle {
+      max-width: 400px;
+      font-size: 14px;
+      line-height: 1.58;
+      margin-bottom: 24px;
+    }
+
+    .grp-hero .hero-cta-row {
+      gap: 12px;
+    }
+
+    .grp-hero .hero-visual {
+      margin-bottom: -74px;
+    }
+
+    /* Band 1: Pricing Capsules & 4 Numbered Steps on Royal Purple */
+    .grp-pricing-band {
+      position: relative;
+      background: linear-gradient(180deg, var(--mf-purple-top) 0%, var(--mf-purple-bot) 100%);
+      padding-top: 52px;
+      overflow: hidden;
+    }
+
+    .grp-band-heading {
+      text-align: center;
+      position: relative;
+      z-index: 3;
+      margin-bottom: 36px;
+    }
+
+    .grp-band-heading .section-heading-playful {
+      margin-bottom: 8px;
+    }
+
+    .grp-band-sub {
+      font-size: 14.5px;
+      font-weight: 600;
+      color: rgba(255, 255, 255, 0.88);
+    }
+
+    .grp-prices-row {
+      position: relative;
+      z-index: 3;
+      max-width: 740px;
+      margin: 0 auto 66px;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 32px;
+      align-items: stretch;
+    }
+
+    .grp-price-capsule {
+      border-radius: 36px;
+      padding: 34px 28px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .grp-price-capsule:hover {
+      transform: translateY(-4px);
+    }
+
+    .grp-price-capsule--white {
+      background: #ffffff;
+      border: 4px solid transparent;
+      color: #232245;
+      box-shadow: 0 18px 38px rgba(32, 6, 58, 0.28);
+    }
+
+    .grp-price-capsule--gold {
+      background: linear-gradient(180deg, #ffce24 0%, #f39c00 100%);
+      border: 4px solid #ffffff;
+      color: #281800;
+      box-shadow: 0 20px 42px rgba(243, 156, 0, 0.34), 0 12px 32px rgba(28, 4, 52, 0.28);
+    }
+
+    .grp-capsule-title {
+      font-family: var(--font-display);
+      font-size: 22px;
+      font-weight: 800;
+      line-height: 1.2;
+      margin-bottom: 10px;
+    }
+
+    .grp-price-capsule--white .grp-capsule-title {
+      color: #232245;
+    }
+
+    .grp-price-capsule--gold .grp-capsule-title {
+      color: #281800;
+    }
+
+    .grp-capsule-amount {
+      font-family: var(--font-display);
+      font-size: 56px;
+      font-weight: 800;
+      line-height: 1;
+      letter-spacing: -0.02em;
+      margin-bottom: 8px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .grp-price-capsule--white .grp-capsule-amount {
+      color: #232245;
+    }
+
+    .grp-price-capsule--gold .grp-capsule-amount {
+      color: #281800;
+    }
+
+    .grp-capsule-caption {
+      height: 22px;
+      line-height: 22px;
+      font-size: 13.5px;
+      font-weight: 700;
+      margin-bottom: 24px;
+    }
+
+    .grp-price-capsule--white .grp-capsule-caption {
+      color: var(--ink-muted);
+    }
+
+    .grp-price-capsule--gold .grp-capsule-caption {
+      color: #3d2800;
+    }
+
+    .grp-tribe-wrap {
+      padding-bottom: 58px;
+    }
+
+    .badge-purple {
+      background: linear-gradient(180deg, #9b35b8 0%, #681782 100%);
+      box-shadow: 0 0 0 6px rgba(155, 53, 184, 0.24), 0 6px 14px rgba(56, 8, 74, 0.32);
+    }
+
+    /* Band 3: Pakiet Mikołajkowy (Layout #4 Organic Liquid-Wave Split Showcase) & Świąteczna Fabryka Elfów */
+    .grp-santa-section {
+      padding-top: 0;
+      background: linear-gradient(180deg, #a2157b 0%, #9d157b 100%);
+    }
+
+    .grp-santa-split {
+      position: relative;
+      background: #181548;
+      overflow: hidden;
+    }
+
+    .grp-wave-mask {
+      position: absolute;
+      top: -2px;
+      left: -2px;
+      width: calc(100% + 4px);
+      height: calc(100% + 4px);
+      z-index: 1;
+      pointer-events: none;
+      filter: drop-shadow(8px 2px 20px rgba(8, 6, 36, 0.35));
+    }
+
+    .grp-wave-circle {
+      position: absolute;
+      border-radius: 50%;
+      z-index: 2;
+      pointer-events: none;
+    }
+
+    .grp-wave-circle--gold {
+      width: 50px;
+      height: 50px;
+      left: 53.2%;
+      top: 17%;
+      margin-left: -25px;
+      background: linear-gradient(180deg, #ffce24 0%, #f39c00 100%);
+      box-shadow: 0 0 0 6px rgba(255, 255, 255, 0.92), 0 14px 28px rgba(8, 6, 36, 0.38);
+      animation: grpBubbleFloat 6s ease-in-out infinite;
+    }
+
+    .grp-wave-circle--cyan {
+      width: 32px;
+      height: 32px;
+      left: 53.6%;
+      top: 72%;
+      margin-left: -16px;
+      background: linear-gradient(180deg, #43e0e2 0%, #1ea7c4 100%);
+      box-shadow: 0 0 0 5px rgba(255, 255, 255, 0.92), 0 12px 24px rgba(8, 6, 36, 0.35);
+      animation: grpBubbleFloat 5.2s ease-in-out infinite reverse;
+    }
+
+    @keyframes grpBubbleFloat {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-7px); }
+    }
+
+    .grp-split-grid {
+      position: relative;
+      z-index: 3;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 76px;
+      align-items: center;
+      padding: 68px 0 72px;
+    }
+
+    .grp-split-copy {
+      max-width: 455px;
+    }
+
+    .grp-split-title {
+      font-family: var(--font-display);
+      font-size: clamp(32px, 3.8vw, 44px);
+      font-weight: 800;
+      line-height: 1.06;
+      color: #ffffff;
+      text-shadow: 0 3px 14px rgba(68, 5, 48, 0.28);
+      margin-bottom: 10px;
+    }
+
+    .grp-split-meta {
+      font-family: var(--font-display);
+      font-size: clamp(20px, 2.2vw, 24px);
+      font-weight: 800;
+      line-height: 1.25;
+      color: #ffffff;
+      margin-bottom: 16px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .grp-split-desc {
+      font-size: 14.5px;
+      line-height: 1.64;
+      font-weight: 600;
+      color: rgba(255, 255, 255, 0.92);
+      margin-bottom: 26px;
+    }
+
+    .grp-split-media {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .grp-mobile-wave-top,
+    .grp-mobile-wave-bottom {
+      display: none;
+    }
+
+    .grp-split-poster {
+      width: 100%;
+      max-width: 300px;
+      border: 5px solid #ffffff;
+      border-radius: 28px;
+      overflow: hidden;
+      background: #181548;
+      box-shadow: 0 20px 42px rgba(8, 6, 36, 0.45);
+    }
+
+    .grp-split-poster img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 853 / 1024;
+      object-fit: cover;
+      object-position: center;
+    }
+
+    .grp-workshops-wrap {
+      position: relative;
+      z-index: 3;
+      padding-top: 48px;
+    }
+
+    .grp-workshops-head {
+      position: relative;
+      z-index: 3;
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .grp-workshops-head .section-heading-playful {
+      font-size: clamp(26px, 3.2vw, 34px);
+      margin-bottom: 0;
+    }
+
+    .grp-workshops-grid {
+      position: relative;
+      z-index: 3;
+      max-width: 960px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+      align-items: start;
+      padding-bottom: 62px;
+    }
+
+    details.grp-workshop-fold {
+      width: 100%;
+      margin: 0 auto;
+      background: #ffffff;
+      color: #232245;
+      border-radius: 28px;
+      box-shadow: 0 18px 36px rgba(68, 6, 48, 0.28);
+      text-align: center;
+      overflow: hidden;
+      transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.24s ease;
+    }
+
+    details.grp-workshop-fold:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 22px 42px rgba(68, 6, 48, 0.34);
+    }
+
+    details.grp-workshop-fold summary {
+      list-style: none;
+      cursor: pointer;
+      padding: 28px 26px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      gap: 8px;
+    }
+
+    details.grp-workshop-fold summary::-webkit-details-marker {
+      display: none;
+    }
+
+    details.grp-workshop-fold summary::after {
+      content: 'Rozwiń opis warsztatu';
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 8px;
+      padding: 6px 16px;
+      border-radius: 999px;
+      background: #f5eef9;
+      color: #76198c;
+      font-family: var(--font-display);
+      font-size: 13px;
+      font-weight: 800;
+      line-height: 1.2;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    details.grp-workshop-fold[open] summary::after {
+      content: 'Ukryj szczegóły';
+      background: #76198c;
+      color: #ffffff;
+    }
+
+    .grp-workshop-title {
+      font-family: var(--font-display);
+      font-size: clamp(21px, 2.1vw, 24px);
+      font-weight: 800;
+      color: #232245;
+      line-height: 1.2;
+      margin: 0;
+    }
+
+    .grp-workshop-lead {
+      font-size: 14px;
+      line-height: 1.55;
+      color: var(--ink-muted);
+      font-weight: 700;
+      margin: 0;
+      max-width: 38ch;
+    }
+
+    .grp-workshop-body {
+      padding: 18px 26px 28px;
+      border-top: 2px solid #f4ecf8;
+      text-align: center;
+    }
+
+    .grp-workshop-desc {
+      font-size: 13.5px;
+      line-height: 1.62;
+      color: #4f5870;
+      font-weight: 600;
+      margin: 0 auto;
+      max-width: 42ch;
+    }
+
+    .grp-workshop-points {
+      list-style: none;
+      margin: 16px auto 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      max-width: 380px;
+    }
+
+    .grp-workshop-points li {
+      background: #f8f3fb;
+      border-radius: 14px;
+      padding: 9px 14px;
+      font-size: 13px;
+      line-height: 1.45;
+      font-weight: 700;
+      color: #232245;
+      text-align: center;
+    }
+
+    .grp-ridge-to-contact svg {
+      height: 76px;
+    }
+
+    /* Band 4: Rezerwacja Terminu (Exact ref_4 Contact Grammar) */
+    .grp-contact-header {
+      text-align: center;
+      margin-bottom: 24px;
+    }
+
+    .grp-direct-line {
+      font-size: 13.5px;
+      font-weight: 700;
+      line-height: 1.62;
+      color: rgba(255, 255, 255, 0.88);
+    }
+
+    .grp-direct-line a {
+      color: var(--accent-gold-soft);
+      font-weight: 800;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      transition: color 0.18s ease;
+    }
+
+    .grp-direct-line a:hover {
+      color: var(--accent-yellow);
+    }
+
+    #rezerwacja .contact-form input,
+    #rezerwacja .contact-form textarea {
+      border: none;
+      border-radius: 18px;
+      background: rgba(255, 255, 255, 0.14);
+    }
+
+    #rezerwacja .contact-form input:focus,
+    #rezerwacja .contact-form textarea:focus {
+      background: rgba(255, 255, 255, 0.22);
+      box-shadow: 0 0 0 2px var(--accent-yellow);
+    }
+
+    #rezerwacja .contact-form-footer {
+      justify-content: flex-end;
+    }
+
+    #rezerwacja .form-status {
+      flex: 1 1 200px;
+      text-align: left;
+    }
+
+    @media (max-width: 960px) {
+      .grp-hero .hero-visual,
+      .grp-pricing-band .tribe-visual,
+      #rezerwacja .contact-visual {
+        display: none !important;
+      }
+
+      .grp-hero .hero-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+
+      .grp-hero .hero-content {
+        text-align: center;
+      }
+
+      .grp-hero .hero-title-main {
+        white-space: normal;
+      }
+
+      .grp-hero .hero-subtitle {
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .grp-hero .hero-cta-row {
+        justify-content: center;
+      }
+
+      .grp-band-heading {
+        text-align: center;
+      }
+
+      .grp-prices-row {
+        grid-template-columns: 1fr;
+        max-width: 420px;
+        margin-left: auto;
+        margin-right: auto;
+        justify-items: center;
+      }
+
+      .grp-price-capsule {
+        width: 100%;
+        text-align: center;
+        align-items: center;
+      }
+
+      .grp-tribe-wrap,
+      .grp-tribe-wrap .tribe-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+
+      .grp-tribe-wrap .tribe-content {
+        max-width: 540px;
+        margin: 0 auto;
+      }
+
+      .grp-tribe-wrap .steps-list {
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      #dodatki .carousel-wrapper {
+        justify-content: center;
+      }
+
+      #dodatki .activities-track {
+        justify-items: center;
+      }
+
+      #dodatki .activity-card {
+        width: 100%;
+        text-align: center;
+      }
+
+      #dodatki .carousel-dots {
+        justify-content: center;
+      }
+
+      .grp-santa-split {
+        background: linear-gradient(180deg, #d81b7f 0%, #a2157b 100%);
+      }
+
+      .grp-wave-mask,
+      .grp-wave-circle {
+        display: none;
+      }
+
+      .grp-split-grid {
+        grid-template-columns: 1fr;
+        gap: 0;
+        padding: 44px 0 0;
+        text-align: center;
+      }
+
+      .grp-split-copy {
+        max-width: 540px;
+        margin: 0 auto;
+        text-align: center;
+        padding-bottom: 42px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .grp-split-desc {
+        margin-left: auto;
+        margin-right: auto;
+        text-align: center;
+      }
+
+      .grp-split-media {
+        position: relative;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        background: #181548;
+        margin: 0 -28px;
+        padding: 54px 28px 56px;
+      }
+
+      .grp-split-poster {
+        margin: 0 auto;
+      }
+
+      .grp-mobile-wave-top,
+      .grp-mobile-wave-bottom {
+        display: block;
+        position: absolute;
+        left: 0;
+        width: 100%;
+        line-height: 0;
+        pointer-events: none;
+      }
+
+      .grp-mobile-wave-top {
+        top: -1px;
+      }
+
+      .grp-mobile-wave-bottom {
+        bottom: -1px;
+      }
+
+      .grp-mobile-wave-top svg,
+      .grp-mobile-wave-bottom svg {
+        display: block;
+        width: 100%;
+        height: 26px;
+      }
+
+      .grp-workshops-head {
+        text-align: center;
+      }
+
+      .grp-workshops-grid {
+        grid-template-columns: 1fr;
+        max-width: 520px;
+        margin-left: auto;
+        margin-right: auto;
+        justify-items: center;
+      }
+
+      #rezerwacja .contact-form-wrap {
+        max-width: 520px;
+        width: 100%;
+        margin: 0 auto;
+        text-align: center;
+      }
+
+      #rezerwacja .contact-form-footer {
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+      }
+
+      #rezerwacja .form-status {
+        flex: none;
+        width: 100%;
+        text-align: center;
+      }
+
+      #rezerwacja .contact-form-footer .btn-pill {
+        margin-left: auto;
+        margin-right: auto;
+      }
+    }
+
+    @media (max-width: 580px) {
+      .grp-hero .hero-title-main {
+        white-space: normal;
+      }
+
+      .grp-split-media {
+        margin: 0 -18px;
+        padding: 48px 18px 50px;
+      }
+
+      .grp-split-poster {
+        max-width: 280px;
+      }
+
+      #dodatki .activity-card {
+        max-width: 340px;
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      details.grp-workshop-fold summary {
+        padding: 22px 20px;
+      }
+
+      .grp-workshop-body {
+        padding: 16px 20px 24px;
+      }
+
+      .grp-capsule-amount {
+        font-size: 48px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- TOP NAVIGATION -->
+  <header class="site-header" id="top">
+    <div class="header-top-stripe"></div>
+    <div class="container header-inner">
+      <a href="index.html" class="logo-tab" aria-label="MAX FUN – Planeta Zabawy">
+        <img src="assets/photos/max-fun-logo-alpha.webp" alt="MAX FUN Logo" class="logo-img" />
+        <span class="logo-sub">PLANETA ZABAWY</span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Główna nawigacja">
+        <a href="index.html" class="nav-link">START</a>
+        <a href="atrakcje.html" class="nav-link">ATRAKCJE</a>
+        <a href="cennik.html" class="nav-link">CENNIK</a>
+        <div class="nav-dropdown">
+          <button type="button" class="nav-link nav-dropdown-trigger active" aria-expanded="false">
+            <span>OFERTA</span>
+            <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </button>
+          <div class="nav-dropdown-menu">
+            <a href="urodziny.html">Oferta Urodzinowa</a>
+            <a href="grupy.html" aria-current="page">Oferta Grupowa &amp; Mikołajkowa</a>
+            <a href="nocowanki.html">Nocowanki i Warsztaty <span class="nav-badge-new">NOWE</span></a>
+          </div>
+        </div>
+        <a href="kawiarnia.html" class="nav-link">KAWIARNIA</a>
+        <a href="kontakt.html" class="nav-link">KONTAKT</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Otwórz menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         HERO: OFERTA GRUPOWA (Exact ref_1 Sky-Blue Hero Anatomy)
+    ========================================================== -->
+    <section class="hero-section grp-hero" id="start">
+      <svg class="cloud cloud-1" viewBox="0 0 220 90" aria-hidden="true">
+        <path d="M35 80h150a25 25 0 0 0 4-49.7A38 38 0 0 0 116 18a32 32 0 0 0-56 17.5A24 24 0 0 0 35 80Z" fill="#ffffff"/>
+      </svg>
+      <svg class="cloud cloud-2" viewBox="0 0 180 74" aria-hidden="true">
+        <path d="M26 66h128a20 20 0 0 0 3-39.8A30 30 0 0 0 98 14a26 26 0 0 0-46 14A20 20 0 0 0 26 66Z" fill="#ffffff"/>
+      </svg>
+      <svg class="cloud cloud-3" viewBox="0 0 160 64" aria-hidden="true">
+        <path d="M22 58h116a18 18 0 0 0 2-35.8A27 27 0 0 0 86 12a22 22 0 0 0-40 12A18 18 0 0 0 22 58Z" fill="#ffffff"/>
+      </svg>
+      <svg class="cloud cloud-4" viewBox="0 0 140 58" aria-hidden="true">
+        <path d="M20 52h100a16 16 0 0 0 2-31.8A24 24 0 0 0 74 10a20 20 0 0 0-35 10A16 16 0 0 0 20 52Z" fill="#ffffff"/>
+      </svg>
+
+      <div class="hero-sparkles" aria-hidden="true">
+        <span class="sparkle s1"></span>
+        <span class="sparkle s2"></span>
+        <span class="sparkle s3"></span>
+        <span class="sparkle s4"></span>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <h1 class="hero-title">
+            <span class="hero-title-top">Oferta grupowa</span>
+            <span class="hero-title-main">Dla Szkół i Grup</span>
+          </h1>
+          <p class="hero-subtitle">
+            Wycieczki szkolne, przedszkolne i integracje dla grup od 15 osób. Zabawa bez limitu, automaty w cenie i darmowa kawa dla opiekunów.
+          </p>
+          <div class="hero-cta-row">
+            <a href="#cennik-grupowy" class="btn-pill btn-yellow">
+              <span>CENNIK GRUPOWY</span>
+              <span class="btn-circle-icon" aria-hidden="true">
+                <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+              </span>
+            </a>
+            <a href="#pakiet-mikolajkowy" class="btn-pill btn-magenta">
+              <span>PAKIET MIKOŁAJKOWY</span>
+              <span class="btn-circle-icon" aria-hidden="true">
+                <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+              </span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-kart-wrap">
+            <img src="assets/illustrations/hero-kart.png" alt="Kolorowy pojazd Max Fun pełen uśmiechniętych dzieci wyruszających na wycieczkę" class="hero-kart-img" />
+            <div class="hero-kart-shadow" aria-hidden="true"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Rolling Double Hill Wave Transition to Band 1 (Royal Purple) -->
+      <div class="wave-divider wave-hero-bottom" aria-hidden="true">
+        <svg viewBox="0 0 1440 130" preserveAspectRatio="none">
+          <path d="M0,78 C240,126 480,28 760,64 C1040,100 1260,34 1440,56 L1440,130 L0,130 Z" fill="#8f29a8" opacity="0.55"></path>
+          <path d="M0,92 C280,42 540,122 860,72 C1120,32 1310,74 1440,62 L1440,130 L0,130 Z" fill="#76198c"></path>
+        </svg>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         BAND 1: CENNIK DLA GRUP & W CENIE I UDOGODNIENIA (Royal Purple)
+    ========================================================== -->
+    <section class="grp-pricing-band" id="cennik-grupowy">
+      <svg class="section-dotted-arc arc-tribe" viewBox="0 0 1200 420" fill="none" aria-hidden="true">
+        <path d="M-40 320 C 260 40, 740 420, 1240 110" stroke="rgba(255,255,255,0.16)" stroke-width="2" stroke-dasharray="6 8" />
+      </svg>
+
+      <div class="container">
+        <header class="grp-band-heading">
+          <h2 class="section-heading-playful">Cennik dla grup od 15 osób</h2>
+          <p class="grp-band-sub">Cena wejścia za jedną osobę — bez limitu czasowego</p>
+        </header>
+
+        <!-- Two Solid Price Capsules with Identical Box Model & Baselines -->
+        <div class="grp-prices-row">
+          <article class="grp-price-capsule grp-price-capsule--white">
+            <h3 class="grp-capsule-title">Poniedziałek – Czwartek</h3>
+            <div class="grp-capsule-amount">40,50 zł</div>
+            <p class="grp-capsule-caption">za osobę · od 15 osób</p>
+            <a href="#rezerwacja" class="btn-pill btn-yellow">
+              <span>ZAREZERWUJ TERMIN</span>
+              <span class="btn-circle-icon" aria-hidden="true">
+                <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+              </span>
+            </a>
+          </article>
+
+          <article class="grp-price-capsule grp-price-capsule--gold">
+            <h3 class="grp-capsule-title">Piątek – Niedziela</h3>
+            <div class="grp-capsule-amount">49,50 zł</div>
+            <p class="grp-capsule-caption">za osobę · od 15 osób</p>
+            <a href="#rezerwacja" class="btn-pill btn-magenta">
+              <span>ZAREZERWUJ TERMIN</span>
+              <span class="btn-circle-icon" aria-hidden="true">
+                <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+              </span>
+            </a>
+          </article>
+        </div>
+
+        <!-- 4 Numbered Steps Directly on Clean Purple Background -->
+        <div class="tribe-grid grp-tribe-wrap">
+          <div class="tribe-visual">
+            <div class="mascot-wrap">
+              <img src="assets/illustrations/mascot-explorer.png" alt="Odkrywca Planety Zabawy Max Fun witający wycieczki szkolne" class="mascot-img" />
+              <div class="mascot-shadow" aria-hidden="true"></div>
+            </div>
+          </div>
+
+          <div class="tribe-content">
+            <h2 class="section-heading-playful">W cenie i udogodnienia</h2>
+
+            <ol class="steps-list">
+              <li class="step-item">
+                <div class="step-badge badge-cyan">1</div>
+                <div class="step-text">
+                  <h3>Wejście bez limitu czasowego</h3>
+                  <p>Bawialnia, zjeżdżalnie i trampoliny bez ograniczeń w ramach wycieczki.</p>
+                </div>
+              </li>
+
+              <li class="step-item">
+                <div class="step-badge badge-yellow">2</div>
+                <div class="step-text">
+                  <h3>Maszyny żetonowe w cenie wejścia</h3>
+                  <p>Automaty zręcznościowe dostępne dla dzieci bez dodatkowych żetonów.</p>
+                </div>
+              </li>
+
+              <li class="step-item">
+                <div class="step-badge badge-magenta">3</div>
+                <div class="step-text">
+                  <h3>Kawa dla opiekunów GRATIS</h3>
+                  <p>Aromatyczna kawa i odpoczynek dla nauczycieli w Max Fun Cafe.</p>
+                </div>
+              </li>
+
+              <li class="step-item">
+                <div class="step-badge badge-purple">4</div>
+                <div class="step-text">
+                  <h3>Możliwość organizacji dojazdu</h3>
+                  <p>Pomagamy zorganizować transport dla szkół i przedszkoli przy rezerwacji.</p>
+                </div>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+
+      <!-- Silhouette Ridge Transition into Midnight Cosmic Navy -->
+      <div class="silhouette-ridge ridge-to-night" aria-hidden="true">
+        <svg viewBox="0 0 1440 96" preserveAspectRatio="none">
+          <path d="M0,48 Q180,18 360,44 T720,38 T1080,46 T1440,34 L1440,96 L0,96 Z" fill="#13123c"/>
+          <g fill="#13123c">
+            <path d="M90,46 L104,22 L118,46 Z" />
+            <path d="M124,44 L134,27 L144,44 Z" />
+            <circle cx="176" cy="34" r="10" />
+            <ellipse cx="176" cy="34" rx="18" ry="4" fill="none" stroke="#13123c" stroke-width="3" transform="rotate(-15 176 34)" />
+            <path d="M688,42 L720,10 L752,42 Z" />
+            <path d="M1170,45 L1186,20 L1202,45 Z" />
+            <path d="M1210,43 L1222,25 L1234,43 Z" />
+            <path d="M1290,41 L1308,16 L1326,41 Z" />
+          </g>
+        </svg>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         BAND 2: ATRAKCJE EKSTRA (Authentic ref_2 Interactive Night Carousel)
+    ========================================================== -->
+    <section class="activities-section" id="dodatki">
+      <div class="night-sky-decor" aria-hidden="true">
+        <svg class="night-moon" width="38" height="38" viewBox="0 0 40 40">
+          <path d="M26 6a14 14 0 1 0 9 24.5A11.5 11.5 0 0 1 26 6Z" fill="#fcb900"/>
+        </svg>
+        <svg class="night-dotted-line" viewBox="0 0 1200 130" fill="none">
+          <path d="M40 90 Q 340 15, 600 52 T 1160 72" stroke="rgba(255,255,255,0.18)" stroke-width="1.8" stroke-dasharray="5 7"/>
+        </svg>
+        <span class="star st-1"></span>
+        <span class="star st-2"></span>
+        <span class="star st-3"></span>
+        <span class="star st-4"></span>
+        <span class="star st-5"></span>
+        <span class="star st-6"></span>
+        <span class="star st-7"></span>
+        <span class="star st-8"></span>
+        <span class="star st-9"></span>
+        <span class="star st-10"></span>
+      </div>
+
+      <div class="container">
+        <div class="section-header-centered">
+          <h2 class="section-heading-caps">ATRAKCJE EKSTRA</h2>
+        </div>
+
+        <div class="carousel-wrapper">
+          <button type="button" class="carousel-arrow prev-btn" id="grpPrevBtn" aria-label="Poprzednia atrakcja ekstra">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+          </button>
+
+          <div class="activities-track" id="grpCarouselTrack" role="region" aria-label="Karuzela atrakcji ekstra dla grup"></div>
+
+          <button type="button" class="carousel-arrow next-btn" id="grpNextBtn" aria-label="Następna atrakcja ekstra">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+          </button>
+        </div>
+
+        <div class="carousel-dots" id="grpCarouselDots" aria-label="Wybierz atrakcję ekstra"></div>
+      </div>
+
+      <!-- Silhouette Ridge Transition into Vivid Magenta -->
+      <div class="silhouette-ridge ridge-from-night" aria-hidden="true">
+        <svg viewBox="0 0 1440 92" preserveAspectRatio="none">
+          <path d="M0,50 Q210,16 420,46 T840,38 T1200,52 T1440,32 L1440,92 L0,92 Z" fill="#d81b7f"/>
+          <g fill="#d81b7f">
+            <path d="M110,48 L124,22 L138,48 Z" />
+            <path d="M144,44 L156,26 L168,44 Z" />
+            <path d="M980,44 L1008,14 L1036,44 Z" />
+            <path d="M1260,46 L1274,24 L1288,46 Z" />
+            <path d="M1294,42 L1306,22 L1318,42 Z" />
+          </g>
+        </svg>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         BAND 3: PAKIET MIKOŁAJKOWY & ŚWIĄTECZNA FABRYKA ELFÓW (Vivid Magenta)
+    ========================================================== -->
+    <section class="emotions-section grp-santa-section" id="pakiet-mikolajkowy">
+      <!-- Layout #4: Full-Width Organic Liquid-Wave Split Showcase -->
+      <div class="grp-santa-split">
+        <svg class="grp-wave-mask" viewBox="0 0 1440 520" preserveAspectRatio="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="grpWaveGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#d81b7f" />
+              <stop offset="100%" stop-color="#a2157b" />
+            </linearGradient>
+          </defs>
+          <path d="M-4,-4 L1444,-4 L1444,22 C1220,42 1000,8 790,26 C780,82 716,100 716,158 C716,216 786,218 786,268 C786,320 714,332 714,388 C714,442 778,458 788,494 C1000,512 1220,478 1444,498 L1444,524 L-4,524 Z" fill="url(#grpWaveGrad)" />
+        </svg>
+
+        <span class="grp-wave-circle grp-wave-circle--gold" aria-hidden="true"></span>
+        <span class="grp-wave-circle grp-wave-circle--cyan" aria-hidden="true"></span>
+
+        <div class="container">
+          <div class="grp-split-grid">
+            <div class="grp-split-copy">
+              <h2 class="grp-split-title">Pakiet Mikołajkowy</h2>
+              <p class="grp-split-meta"><span class="nowrap">69 zł / os.</span> &middot; 23.11 – 21.12.2026</p>
+              <p class="grp-split-desc">
+                W ramach pakietu na dzieci czeka nielimitowana zabawa w bawialni Max Fun, wspólne tańce przy świątecznych hitach, mini quizy, spotkanie ze Świętym Mikołajem oraz wybrany warsztat w Świątecznej Fabryce Elfów.
+              </p>
+              <a href="#rezerwacja" class="btn-pill btn-yellow">
+                <span>ZAPISZ GRUPĘ</span>
+                <span class="btn-circle-icon" aria-hidden="true">
+                  <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                </span>
+              </a>
+            </div>
+
+            <div class="grp-split-media">
+              <div class="grp-mobile-wave-top" aria-hidden="true">
+                <svg viewBox="0 0 600 26" preserveAspectRatio="none">
+                  <path d="M0,0 L600,0 L600,10 C430,28 190,26 0,8 Z" fill="#a2157b"></path>
+                </svg>
+              </div>
+
+              <figure class="grp-split-poster">
+                <img src="assets/photos/mikolajki-maxfun-853x1024.jpg" alt="Pakiet Mikołajkowy ze Świętym Mikołajem i Elfami w Max Fun Olsztyn" loading="lazy" data-lightbox-src="assets/photos/mikolajki-maxfun-853x1024.jpg" data-lightbox-caption="Pakiet Mikołajkowy dla Grup – 6 grudnia, 10:00–12:00" />
+              </figure>
+
+              <div class="grp-mobile-wave-bottom" aria-hidden="true">
+                <svg viewBox="0 0 600 26" preserveAspectRatio="none">
+                  <path d="M0,26 L600,26 L600,16 C410,0 170,2 0,18 Z" fill="#a2157b"></path>
+                </svg>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom: Świąteczna Fabryka Elfów — 4 Centered White Expandable Workshop Folds -->
+      <div class="container grp-workshops-wrap" id="warsztaty">
+        <header class="grp-workshops-head">
+          <h3 class="section-heading-playful">Świąteczna Fabryka Elfów — wybierz jeden z warsztatów</h3>
+        </header>
+
+        <div class="grp-workshops-grid">
+          <details class="grp-workshop-fold">
+            <summary>
+              <h4 class="grp-workshop-title">Fabryka ozdób choinkowych</h4>
+              <p class="grp-workshop-lead">Twórcze zajęcia plastyczne, podczas których dzieci tworzą własne świąteczne dekoracje.</p>
+            </summary>
+            <div class="grp-workshop-body">
+              <p class="grp-workshop-desc">
+                Pod opieką naszych animatorów każde dziecko własnoręcznie wykonuje i zdobi wyjątkową ozdobę na choinkę, zabierając gotową pamiątkę ze sobą do domu.
+              </p>
+              <ul class="grp-workshop-points">
+                <li>Wszystkie materiały plastyczne i dekoracyjne w cenie</li>
+                <li>Wsparcie i animacja ze strony opiekunów Max Fun</li>
+                <li>Gotowa ozdoba choinkowa do zabrania do domu</li>
+                <li>Czas trwania warsztatu dopasowany do wieku grupy</li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="grp-workshop-fold">
+            <summary>
+              <h4 class="grp-workshop-title">Pachnące piernikowe cuda</h4>
+              <p class="grp-workshop-lead">Aromatyczne warsztaty cukiernicze z dekorowaniem świątecznych pierniczków.</p>
+            </summary>
+            <div class="grp-workshop-body">
+              <p class="grp-workshop-desc">
+                Słodka i twórcza zabawa rozwijająca zdolności manualne — dzieci ozdabiają korzenne pierniczki kolorowymi lukrami, pisakami oraz posypkami.
+              </p>
+              <ul class="grp-workshop-points">
+                <li>Świeżo wypieczone pierniczki dla każdego uczestnika</li>
+                <li>Kolorowe lukry, posypki i jadalne dekoracje</li>
+                <li>Zabawa sensoryczna i manualna pod opieką animatorów</li>
+                <li>Udekorowane pierniczki zapakowane na wynos</li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="grp-workshop-fold">
+            <summary>
+              <h4 class="grp-workshop-title">Eko-prezent od serca</h4>
+              <p class="grp-workshop-lead">Ekologiczne warsztaty rękodzielnicze z tworzeniem upominków z naturalnych materiałów.</p>
+            </summary>
+            <div class="grp-workshop-body">
+              <p class="grp-workshop-desc">
+                Podczas zajęć dzieci rozwijają wyobraźnię i postawy proekologiczne, tworząc wyjątkowe świąteczne prezenty dla bliskich z naturalnych dodatków.
+              </p>
+              <ul class="grp-workshop-points">
+                <li>Zestaw naturalnych i ekologicznych materiałów rękodzielniczych</li>
+                <li>Wykonanie własnoręcznego prezentu świątecznego dla bliskich</li>
+                <li>Pomoc animatorów oraz inspiracje dopasowane do wieku grupy</li>
+                <li>Ozdobne zapakowanie przygotowanego upominku</li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="grp-workshop-fold">
+            <summary>
+              <h4 class="grp-workshop-title">List do Świętego Mikołaja</h4>
+              <p class="grp-workshop-lead">Kreatywne pisanie i zdobienie świątecznych listów do wręczenia Mikołajowi.</p>
+            </summary>
+            <div class="grp-workshop-body">
+              <p class="grp-workshop-desc">
+                Magiczne zajęcia, podczas których najmłodsi projektują, piszą lub rysują swoje świąteczne marzenia i ozdabiają koperty gotowe do przekazania podczas spotkania ze Świętym Mikołajem.
+              </p>
+              <ul class="grp-workshop-points">
+                <li>Ozdobna papeteria, koperty, naklejki i przybory plastyczne</li>
+                <li>Wsparcie animatorów dla młodszych dzieci przy rysowaniu i pisaniu</li>
+                <li>Uroczyste przekazanie listu podczas spotkania z Mikołajem</li>
+                <li>Wyjątkowy klimat świątecznej poczty Elfów</li>
+              </ul>
+            </div>
+          </details>
+        </div>
+      </div>
+
+      <!-- Silhouette Ridge Transition into Deep Purple Contact Section -->
+      <div class="silhouette-ridge grp-ridge-to-contact" aria-hidden="true">
+        <svg viewBox="0 0 1440 88" preserveAspectRatio="none">
+          <path d="M0,48 Q260,10 560,46 T1100,32 T1440,46 L1440,88 L0,88 Z" fill="#6b157e"/>
+          <g fill="#6b157e">
+            <path d="M130,38 L146,12 L162,38 Z"/>
+            <path d="M168,36 L180,18 L192,36 Z"/>
+            <path d="M620,46 L638,16 L656,46 Z"/>
+            <path d="M1220,38 L1236,14 L1252,38 Z"/>
+            <path d="M1258,36 L1270,18 L1282,36 Z"/>
+          </g>
+        </svg>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         BAND 4: ZAREZERWUJ TERMIN (Exact ref_4 Contact Grammar)
+    ========================================================== -->
+    <section class="contact-section" id="rezerwacja">
+      <svg class="section-dotted-arc arc-contact" viewBox="0 0 1200 460" fill="none" aria-hidden="true">
+        <path d="M120 40 C 680 -20, 1140 160, 960 440" stroke="rgba(255,255,255,0.14)" stroke-width="2" stroke-dasharray="6 8"/>
+      </svg>
+
+      <div class="container contact-grid">
+        <div class="contact-visual">
+          <div class="diorama-wrap">
+            <img src="assets/illustrations/contact-diorama.png" alt="Miniaturowa wyspa Planety Zabawy Max Fun ze zjeżdżalnią, trampoliną, gokartami i kawiarnią" class="diorama-img" />
+            <div class="diorama-glow" aria-hidden="true"></div>
+          </div>
+        </div>
+
+        <div class="contact-form-wrap">
+          <header class="grp-contact-header">
+            <h2 class="section-heading-caps contact-heading">ZAREZERWUJ TERMIN</h2>
+            <p class="grp-direct-line">
+              Zadzwoń: <a href="tel:+48536435685">536 435 685</a> lub <a href="tel:+48730332282">730 332 282</a> &middot; <a href="mailto:urodziny.olsztyn@maxfun.pl">urodziny.olsztyn@maxfun.pl</a><br />
+              Wyślij zapytanie o wycieczkę grupową, Pakiet Mikołajkowy lub dojazd.
+            </p>
+          </header>
+
+          <form class="contact-form" id="groupBookingForm" novalidate>
+            <div class="input-group">
+              <span class="input-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+              </span>
+              <input type="text" name="orgName" id="grpOrgName" placeholder="Nazwa szkoły / przedszkola oraz imię opiekuna" required />
+            </div>
+
+            <div class="input-group">
+              <span class="input-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </span>
+              <input type="text" name="contact" id="grpContact" placeholder="Telefon lub adres e-mail" required />
+            </div>
+
+            <div class="input-group input-group-textarea">
+              <span class="input-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+              </span>
+              <textarea name="details" id="grpDetails" rows="4" placeholder="Liczba dzieci, proponowany termin, wybrany pakiet i informacje o dojeździe" required></textarea>
+            </div>
+
+            <div class="contact-form-footer">
+              <p class="form-status" id="groupFormStatus" role="status" aria-live="polite"></p>
+              <button type="submit" class="btn-pill btn-yellow">
+                <span>WYŚLIJ ZAPYTANIE</span>
+                <span class="btn-circle-icon" aria-hidden="true">
+                  <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                </span>
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <!-- Rolling Wave into Electric Blue Footer -->
+      <div class="wave-divider wave-to-footer" aria-hidden="true">
+        <svg viewBox="0 0 1440 84" preserveAspectRatio="none">
+          <path d="M0,18 C360,92 840,-12 1440,56 L1440,84 L0,84 Z" fill="#258ae0"></path>
+        </svg>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       FOOTER (Electric Blue Wave Footer)
+  ========================================================== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="footer-logo-link">
+          <img src="assets/photos/max-fun-logo-alpha.webp" alt="MAX FUN Logo" class="footer-logo-img" />
+        </a>
+        <p class="footer-tagline">Planeta Zabawy w Olsztynie — automaty, trampoliny, VR, gokarty i kawiarnia dla całej rodziny.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>NAWIGACJA</h4>
+        <ul>
+          <li><a href="atrakcje.html">Atrakcje</a></li>
+          <li><a href="cennik.html">Cennik i bilety</a></li>
+          <li><a href="urodziny.html">Oferta urodzinowa</a></li>
+          <li><a href="grupy.html">Oferta grupowa</a></li>
+          <li><a href="nocowanki.html">Nocowanki i warsztaty</a></li>
+          <li><a href="kawiarnia.html">Max Fun Cafe</a></li>
+          <li><a href="kontakt.html">Kontakt i regulaminy</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>KONTAKT</h4>
+        <ul class="footer-contact-list">
+          <li>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <span><a href="tel:+48536435685">536 435 685</a> / <a href="tel:+48730332282">730 332 282</a></span>
+          </li>
+          <li>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            <a href="mailto:urodziny.olsztyn@maxfun.pl">urodziny.olsztyn@maxfun.pl</a>
+          </li>
+          <li>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span>ul. Juliana Tuwima 25, 10-747 Olsztyn<br />(Górny parking Leroy Merlin)</span>
+          </li>
+          <li>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            <span>Pon – Nd: 9:00 – 21:00</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>DOŁĄCZ DO NAS</h4>
+        <div class="social-row">
+          <a href="https://maxfun.pl/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="https://maxfun.pl/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <a href="https://maps.google.com/?q=Juliana+Tuwima+25,+10-747+Olsztyn" target="_blank" rel="noopener noreferrer" aria-label="Google Maps">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </a>
+        </div>
+        <div class="footer-docs">
+          <a href="kontakt.html#regulaminy">Regulaminy do pobrania</a>
+          <a href="kontakt.html#regulaminy">Formularz zgody rodzica</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <span>&copy; 2026 MAX FUN – Planeta Zabawy Olsztyn</span>
+        <div class="footer-legal">
+          <a href="https://maxfun.pl/" target="_blank" rel="noopener noreferrer">Regulamin</a>
+          <a href="https://maxfun.pl/" target="_blank" rel="noopener noreferrer">Polityka prywatności</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      /* --------------------------------------------------------------------
+         1. Atrakcje Ekstra Cosmic Night Carousel (Isolated IDs)
+         -------------------------------------------------------------------- */
+      const extras = [
+        {
+          title: 'STREFY VR',
+          desc: '<span class="nowrap">9 zł / sesja</span> — Wirtualna rzeczywistość dla 1 osoby na futurystycznych stanowiskach LED.',
+          img: 'assets/photos/strefa-vr.webp'
+        },
+        {
+          title: 'GOKARTY NA TORZE',
+          desc: '<span class="nowrap">6 zł / 5 min</span> — Dynamiczna jazda elektrycznymi gokartami po neonowym torze.',
+          img: 'assets/photos/tor-dla-gokartow.webp'
+        },
+        {
+          title: 'SYMULATOR SAMOCHODU',
+          desc: '<span class="nowrap">6 zł / 10 min</span> — Realistyczna jazda za kierownicą pełna emocji dla małych kierowców.',
+          img: 'assets/photos/strefa-bawialni.webp'
+        },
+        {
+          title: 'SYMULATOR WYŚCIGOWY',
+          desc: '<span class="nowrap">9 zł / 7 min</span> — Szybkie okrążenia na wyścigowym torze dla starszaków i młodzieży.',
+          img: 'assets/photos/strefa-trampolin-atrakcje.webp'
+        },
+        {
+          title: 'DROP VR & MOTOR 360°',
+          desc: '<span class="nowrap">9 zł / sesja</span> — Dodatkowe emocje na obrotowym symulatorze Motor VR 360° i Drop VR.',
+          img: 'assets/photos/strefa-vr.webp'
+        }
+      ];
+
+      let activeExtraIdx = 1;
+      const trackEl = document.getElementById('grpCarouselTrack');
+      const dotsEl = document.getElementById('grpCarouselDots');
+      const prevBtn = document.getElementById('grpPrevBtn');
+      const nextBtn = document.getElementById('grpNextBtn');
+
+      function getVisibleCount() {
+        if (window.innerWidth <= 580) return 1;
+        if (window.innerWidth <= 960) return 2;
+        return 4;
+      }
+
+      let lastVisibleCount = getVisibleCount();
+
+      function renderExtrasCarousel() {
+        if (!trackEl || !dotsEl) return;
+        const count = getVisibleCount();
+        lastVisibleCount = count;
+        const total = extras.length;
+        const offset = count === 4 ? -1 : 0;
+        const indices = [];
+
+        for (let i = 0; i < count; i++) {
+          indices.push((activeExtraIdx + offset + i + total) % total);
+        }
+
+        trackEl.innerHTML = indices
+          .map((idx) => {
+            const item = extras[idx];
+            const isActive = idx === activeExtraIdx;
+            return `
+              <article class="activity-card ${isActive ? 'is-active' : ''}" data-idx="${idx}" tabindex="0" role="button" aria-pressed="${isActive}">
+                <div class="activity-thumb">
+                  <img src="${item.img}" alt="${item.title}" loading="lazy" />
+                </div>
+                <h3 class="activity-title">${item.title}</h3>
+                <p class="activity-desc">${item.desc}</p>
+              </article>
+            `;
+          })
+          .join('');
+
+        dotsEl.innerHTML = extras
+          .map(
+            (item, idx) =>
+              `<button type="button" class="carousel-dot ${idx === activeExtraIdx ? 'is-active' : ''}" data-idx="${idx}" aria-label="${item.title}"></button>`
+          )
+          .join('');
+
+        trackEl.querySelectorAll('.activity-card').forEach((card) => {
+          card.addEventListener('click', () => {
+            activeExtraIdx = Number(card.dataset.idx);
+            renderExtrasCarousel();
+          });
+          card.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter' || e.key === ' ') {
+              e.preventDefault();
+              activeExtraIdx = Number(card.dataset.idx);
+              renderExtrasCarousel();
+            }
+          });
+        });
+
+        dotsEl.querySelectorAll('.carousel-dot').forEach((dot) => {
+          dot.addEventListener('click', () => {
+            activeExtraIdx = Number(dot.dataset.idx);
+            renderExtrasCarousel();
+          });
+        });
+      }
+
+      prevBtn?.addEventListener('click', () => {
+        activeExtraIdx = (activeExtraIdx - 1 + extras.length) % extras.length;
+        renderExtrasCarousel();
+      });
+
+      nextBtn?.addEventListener('click', () => {
+        activeExtraIdx = (activeExtraIdx + 1) % extras.length;
+        renderExtrasCarousel();
+      });
+
+      window.addEventListener('resize', () => {
+        if (getVisibleCount() !== lastVisibleCount) {
+          renderExtrasCarousel();
+        }
+      });
+
+      renderExtrasCarousel();
+
+      /* --------------------------------------------------------------------
+         2. Group Booking Form Handler (Isolated ID: #groupBookingForm)
+         -------------------------------------------------------------------- */
+      const form = document.getElementById('groupBookingForm');
+      const status = document.getElementById('groupFormStatus');
+      form?.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const org = document.getElementById('grpOrgName').value.trim();
+        const contact = document.getElementById('grpContact').value.trim();
+        const details = document.getElementById('grpDetails').value.trim();
+
+        if (!org || !contact || !details) {
+          status.textContent = 'Uzupełnij wszystkie pola formularza, aby wysłać zapytanie grupowe.';
+          return;
+        }
+
+        status.textContent = `Dziękujemy, ${org}! Zapytanie grupowe zostało przygotowane — zapraszamy też do kontaktu pod numerem 536 435 685.`;
+        form.reset();
+      });
+    });
+  </script>
+</body>
+</html>

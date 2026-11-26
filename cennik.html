@@ -1,0 +1,1593 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cennik Biletów i Atrakcji | MAX FUN – Planeta Zabawy Olsztyn</title>
+  <meta name="description" content="Sprawdź cennik biletów całodziennych w Max Fun Olsztyn: 45 zł Pon–Czw, 55 zł Pt–Nd i Święta, 2 opiekunów GRATIS, automaty w cenie oraz kalkulator wizyty rodzinnej." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    /* ========================================================================
+       Scoped Creative Layout #1 + Calculator Styles for cennik.html
+       ======================================================================== */
+
+    section[id] {
+      scroll-margin-top: 76px;
+    }
+
+    /* ------------------------------------------------------------------------
+       SECTION 1: STARRY TWILIGHT HERO + BILLOWING CLOUD VALLEY
+       ------------------------------------------------------------------------ */
+    .cen-hero {
+      position: relative;
+      background: linear-gradient(180deg, #0d1233 0%, #241759 62%, #4a1e84 100%);
+      padding-top: 94px;
+      overflow: hidden;
+    }
+
+    .cen-hero-sky {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    .cen-moon {
+      position: absolute;
+      left: 8%;
+      top: 56px;
+      width: 64px;
+      height: 64px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 34% 32%, #a6fcfd 0%, #31cdcf 58%, #1597ab 100%);
+      box-shadow: 0 0 36px rgba(49, 205, 207, 0.65), 0 0 84px rgba(49, 205, 207, 0.28);
+      animation: cenMoonPulse 6s ease-in-out infinite;
+    }
+
+    .cen-moon::before,
+    .cen-moon::after {
+      content: '';
+      position: absolute;
+      border-radius: 50%;
+      background: rgba(13, 62, 82, 0.14);
+    }
+
+    .cen-moon::before {
+      width: 14px;
+      height: 14px;
+      top: 15px;
+      right: 16px;
+    }
+
+    .cen-moon::after {
+      width: 9px;
+      height: 9px;
+      bottom: 16px;
+      left: 17px;
+    }
+
+    @keyframes cenMoonPulse {
+      0%, 100% { transform: scale(1); box-shadow: 0 0 36px rgba(49, 205, 207, 0.62), 0 0 84px rgba(49, 205, 207, 0.26); }
+      50% { transform: scale(1.04); box-shadow: 0 0 44px rgba(49, 205, 207, 0.78), 0 0 96px rgba(49, 205, 207, 0.34); }
+    }
+
+    .cen-star {
+      position: absolute;
+      width: 4px;
+      height: 4px;
+      border-radius: 50%;
+      background: #ffffff;
+      opacity: 0.75;
+      animation: cenTwinkle 3.8s ease-in-out infinite;
+    }
+
+    .cen-star--lg {
+      width: 6px;
+      height: 6px;
+      box-shadow: 0 0 10px rgba(255, 255, 255, 0.85);
+    }
+
+    .cen-star--cyan {
+      background: #31cdcf;
+      box-shadow: 0 0 10px rgba(49, 205, 207, 0.85);
+    }
+
+    .cen-star--gold {
+      background: #f6e8ae;
+      box-shadow: 0 0 10px rgba(246, 232, 174, 0.8);
+    }
+
+    .cs-1 { top: 44px; left: 22%; animation-delay: 0.1s; }
+    .cs-2 { top: 96px; left: 16%; animation-delay: 1.2s; }
+    .cs-3 { top: 68px; left: 34%; animation-delay: 0.7s; width: 3px; height: 3px; }
+    .cs-4 { top: 42px; right: 28%; animation-delay: 1.7s; }
+    .cs-5 { top: 78px; right: 14%; animation-delay: 0.4s; }
+    .cs-6 { top: 148px; right: 22%; animation-delay: 2.1s; width: 3px; height: 3px; }
+    .cs-7 { top: 185px; left: 11%; animation-delay: 1.5s; }
+    .cs-8 { top: 126px; left: 28%; animation-delay: 2.6s; width: 3px; height: 3px; }
+    .cs-9 { top: 132px; right: 8%; animation-delay: 0.9s; }
+    .cs-10 { top: 230px; right: 17%; animation-delay: 2.3s; width: 3px; height: 3px; }
+    .cs-11 { top: 248px; left: 24%; animation-delay: 1.8s; width: 3px; height: 3px; }
+    .cs-12 { top: 52px; left: 52%; animation-delay: 2.9s; width: 3px; height: 3px; }
+
+    @keyframes cenTwinkle {
+      0%, 100% { opacity: 0.28; transform: scale(0.85); }
+      50% { opacity: 1; transform: scale(1.28); }
+    }
+
+    /* Outer edge floating MaxFun visuals framing centered copy */
+    .cen-hero-art {
+      position: absolute;
+      bottom: 42px;
+      z-index: 2;
+      pointer-events: none;
+    }
+
+    .cen-hero-art img {
+      width: 100%;
+      height: auto;
+      display: block;
+      filter: drop-shadow(0 20px 30px rgba(8, 6, 32, 0.5));
+      animation: cenFloat 5.8s ease-in-out infinite;
+    }
+
+    .cen-hero-art--left {
+      left: clamp(14px, 2.2vw, 44px);
+      width: clamp(165px, 16vw, 232px);
+      bottom: 50px;
+    }
+
+    .cen-hero-art--right {
+      right: clamp(14px, 2vw, 38px);
+      width: clamp(190px, 19vw, 276px);
+      bottom: 44px;
+    }
+
+    .cen-hero-art--right img {
+      animation-delay: 1.2s;
+    }
+
+    @keyframes cenFloat {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-8px); }
+    }
+
+    .cen-hero-inner {
+      position: relative;
+      z-index: 4;
+      max-width: 620px;
+      margin: 0 auto;
+      text-align: center;
+      padding-bottom: 52px;
+    }
+
+    .cen-hero-title {
+      font-family: var(--font-display);
+      font-size: clamp(38px, 4.6vw, 56px);
+      font-weight: 800;
+      line-height: 1.06;
+      letter-spacing: -0.015em;
+      color: #ffffff;
+      margin-bottom: 18px;
+      text-shadow: 0 6px 24px rgba(7, 8, 30, 0.45);
+    }
+
+    .cen-hero-title span {
+      display: block;
+    }
+
+    .cen-hero-sub {
+      max-width: 500px;
+      margin: 0 auto 30px;
+      font-size: 16px;
+      line-height: 1.6;
+      font-weight: 600;
+      color: rgba(255, 255, 255, 0.88);
+    }
+
+    .cen-hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 14px;
+    }
+
+    .cen-btn-white {
+      background: #ffffff;
+      color: #232245;
+      box-shadow: 0 10px 26px rgba(10, 8, 34, 0.34);
+    }
+
+    .cen-btn-white .btn-circle-icon {
+      background: #e9eefb;
+      color: #232245;
+    }
+
+    .cen-btn-white:hover {
+      background: #f8faff;
+      box-shadow: 0 14px 32px rgba(10, 8, 34, 0.44);
+    }
+
+    /* Thick Billowing Pure White Cloud Valley SVG */
+    .cen-cloud-valley {
+      position: relative;
+      z-index: 3;
+      width: 100%;
+      line-height: 0;
+      overflow: hidden;
+      pointer-events: none;
+      margin-bottom: -2px;
+    }
+
+    .cen-cloud-valley svg {
+      display: block;
+      width: 100%;
+      height: clamp(82px, 9.6vw, 138px);
+    }
+
+    /* ------------------------------------------------------------------------
+       SECTION 2: PURE CRISP WHITE CLOUD VALLEY STAGE (#bilety)
+       ------------------------------------------------------------------------ */
+    .cen-valley-section {
+      position: relative;
+      background: #ffffff;
+      color: #232245;
+      padding-top: 26px;
+      overflow: hidden;
+    }
+
+    .cen-valley-inner {
+      position: relative;
+      z-index: 3;
+      padding-bottom: 58px;
+    }
+
+    .cen-valley-header {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .cen-valley-title {
+      font-family: var(--font-display);
+      font-size: clamp(32px, 4vw, 46px);
+      font-weight: 800;
+      line-height: 1.08;
+      color: #232245;
+      margin-bottom: 10px;
+    }
+
+    .cen-valley-sub {
+      font-size: 15.5px;
+      font-weight: 700;
+      color: #5a6278;
+    }
+
+    /* Two pixel-identical solid pricing capsules */
+    .cen-capsules-grid {
+      max-width: 720px;
+      margin: 0 auto 44px;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 28px;
+      align-items: stretch;
+    }
+
+    .cen-capsule {
+      border-radius: 36px;
+      padding: 34px 28px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.24s ease;
+    }
+
+    .cen-capsule:hover {
+      transform: translateY(-4px);
+    }
+
+    .cen-capsule--sky {
+      background: #f4f9ff;
+      border: 4px solid #dceeff;
+      color: #232245;
+      box-shadow: 0 18px 38px rgba(34, 62, 118, 0.1);
+    }
+
+    .cen-capsule--gold {
+      background: linear-gradient(180deg, #ffce24 0%, #f39c00 100%);
+      border: 4px solid #ffdf6b;
+      color: #281800;
+      box-shadow: 0 20px 42px rgba(243, 156, 0, 0.28);
+    }
+
+    .cen-cap-title {
+      font-family: var(--font-display);
+      font-size: 22px;
+      font-weight: 800;
+      line-height: 1.2;
+      margin-bottom: 10px;
+    }
+
+    .cen-capsule--sky .cen-cap-title {
+      color: #232245;
+    }
+
+    .cen-capsule--gold .cen-cap-title {
+      color: #281800;
+    }
+
+    .cen-cap-price {
+      font-family: var(--font-display);
+      font-size: 56px;
+      font-weight: 800;
+      line-height: 1;
+      letter-spacing: -0.02em;
+      font-variant-numeric: tabular-nums;
+      margin-bottom: 8px;
+    }
+
+    .cen-capsule--sky .cen-cap-price {
+      color: #232245;
+    }
+
+    .cen-capsule--gold .cen-cap-price {
+      color: #281800;
+    }
+
+    .cen-cap-caption {
+      height: 22px;
+      line-height: 22px;
+      font-size: 14px;
+      font-weight: 700;
+      margin-bottom: 24px;
+    }
+
+    .cen-capsule--sky .cen-cap-caption {
+      color: #5a6278;
+    }
+
+    .cen-capsule--gold .cen-cap-caption {
+      color: #3d2800;
+    }
+
+    /* Signature Staggered Tactile Floating White Pill-Badges (ZERO borders, ZERO checkmarks) */
+    .cen-perks-stack {
+      max-width: 680px;
+      margin: 0 auto 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    .cen-perk-pill {
+      background: #ffffff;
+      border: none;
+      border-radius: 999px;
+      padding: 12px 22px 12px 14px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      box-shadow: 0 12px 28px rgba(30, 26, 72, 0.1);
+    }
+
+    .cen-perk-pill--1 {
+      transform: translateX(-24px);
+    }
+
+    .cen-perk-pill--2 {
+      transform: translateX(24px);
+    }
+
+    .cen-perk-pill--3 {
+      transform: translateX(-16px);
+    }
+
+    .cen-perk-main {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      min-width: 0;
+    }
+
+    .cen-perk-orb {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      flex-shrink: 0;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-display);
+      font-size: 17px;
+      font-weight: 800;
+      line-height: 1;
+    }
+
+    .cen-orb--cyan {
+      background: #31cdcf;
+      color: #08323f;
+    }
+
+    .cen-orb--magenta {
+      background: #ed1a85;
+      color: #ffffff;
+    }
+
+    .cen-orb--yellow {
+      background: #fcb900;
+      color: #2c1d00;
+    }
+
+    .cen-perk-text {
+      font-family: var(--font-display);
+      font-size: 16px;
+      font-weight: 800;
+      color: #232245;
+      line-height: 1.28;
+    }
+
+    .cen-valley-footnote {
+      text-align: center;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: #6b738b;
+    }
+
+    .cen-wave-to-cosmic svg {
+      height: 76px;
+    }
+
+    /* ------------------------------------------------------------------------
+       SECTION 3: DEEP COSMIC PURPLE FINALE STRIP
+       ------------------------------------------------------------------------ */
+    .cen-cosmic-section {
+      position: relative;
+      background: linear-gradient(180deg, #251352 0%, #14113b 100%);
+      padding-top: 38px;
+      overflow: hidden;
+    }
+
+    .cen-cosmic-inner {
+      position: relative;
+      z-index: 3;
+      padding-bottom: 62px;
+    }
+
+    .cen-cosmic-header {
+      text-align: center;
+      max-width: 600px;
+      margin: 0 auto 38px;
+    }
+
+    .cen-cosmic-title {
+      font-family: var(--font-display);
+      font-size: clamp(30px, 3.8vw, 42px);
+      font-weight: 800;
+      line-height: 1.1;
+      color: #ffffff;
+      margin-bottom: 10px;
+    }
+
+    .cen-cosmic-desc {
+      font-size: 15px;
+      line-height: 1.58;
+      font-weight: 600;
+      color: rgba(255, 255, 255, 0.82);
+    }
+
+    .cen-extras-row {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 16px;
+      align-items: stretch;
+    }
+
+    .cen-extra-tile {
+      background: rgba(255, 255, 255, 0.08);
+      border: none;
+      border-radius: 26px;
+      padding: 24px 14px 22px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      box-shadow: 0 12px 26px rgba(8, 6, 30, 0.34);
+      transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.22s ease;
+    }
+
+    .cen-extra-tile:hover {
+      transform: translateY(-4px);
+      background: rgba(255, 255, 255, 0.13);
+    }
+
+    .cen-extra-top {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .cen-extra-title {
+      font-family: var(--font-display);
+      font-size: 16px;
+      font-weight: 800;
+      line-height: 1.15;
+      color: #ffffff;
+      min-height: 36px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 5px;
+    }
+
+    .cen-extra-meta {
+      font-size: 12px;
+      font-weight: 700;
+      color: rgba(255, 255, 255, 0.72);
+    }
+
+    .cen-extra-price {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 5px 14px;
+      border-radius: 999px;
+      background: linear-gradient(180deg, #ffcf29 0%, #f39c00 100%);
+      color: #281800;
+      font-family: var(--font-display);
+      font-size: 17px;
+      font-weight: 800;
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+
+    .cen-wave-to-purple svg {
+      height: 76px;
+    }
+
+    /* ------------------------------------------------------------------------
+       SECTION 4: ROYAL PURPLE INTERACTIVE CALCULATOR + PAKIETY SPECJALNE
+       ------------------------------------------------------------------------ */
+    .cen-calc-section {
+      position: relative;
+      background: linear-gradient(180deg, var(--mf-purple-top) 0%, var(--mf-purple-bot) 100%);
+      padding-top: 42px;
+      overflow: hidden;
+    }
+
+    .cen-calc-container {
+      position: relative;
+      z-index: 3;
+      padding-bottom: 66px;
+    }
+
+    .cen-calc-head {
+      text-align: center;
+      margin-bottom: 34px;
+    }
+
+    .cen-calc-head .section-heading-playful {
+      margin-bottom: 8px;
+    }
+
+    .cen-calc-lead {
+      font-size: 15px;
+      font-weight: 600;
+      color: rgba(255, 255, 255, 0.88);
+    }
+
+    .cen-calc-card {
+      background: #ffffff;
+      color: #232245;
+      border: none;
+      border-radius: 36px;
+      padding: 34px;
+      box-shadow: 0 24px 52px rgba(24, 5, 48, 0.34);
+      display: grid;
+      grid-template-columns: 1.38fr 0.92fr;
+      gap: 28px;
+      align-items: stretch;
+    }
+
+    .cen-calc-controls {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .cen-calc-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      background: #f5f7fd;
+      border-radius: 20px;
+      padding: 14px 18px;
+    }
+
+    .cen-calc-label-wrap label {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 16.5px;
+      font-weight: 800;
+      line-height: 1.2;
+      color: #232245;
+    }
+
+    .cen-calc-label-wrap small {
+      display: block;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: #5a6278;
+      margin-top: 2px;
+    }
+
+    .cen-calc-select {
+      min-width: 226px;
+      width: auto;
+      max-width: 100%;
+      flex-shrink: 0;
+      padding: 10px 14px;
+      border-radius: 14px;
+      border: 2px solid #dfe6f6;
+      background: #ffffff;
+      color: #232245;
+      font-family: var(--font-body);
+      font-size: 13.5px;
+      font-weight: 800;
+      cursor: pointer;
+      outline: none;
+      transition: border-color 0.18s ease, box-shadow 0.18s ease;
+    }
+
+    .cen-calc-select:focus {
+      border-color: #76198c;
+      box-shadow: 0 0 0 3px #efe2f4;
+    }
+
+    .cen-stepper {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #ffffff;
+      border: 2px solid #dfe6f6;
+      border-radius: 14px;
+      padding: 4px;
+    }
+
+    .cen-step-btn {
+      width: 32px;
+      height: 32px;
+      border-radius: 10px;
+      background: #eef2fb;
+      color: #232245;
+      font-family: var(--font-display);
+      font-size: 19px;
+      font-weight: 800;
+      line-height: 1;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: background-color 0.16s ease, color 0.16s ease;
+    }
+
+    .cen-step-btn:hover {
+      background: #76198c;
+      color: #ffffff;
+    }
+
+    .cen-calc-num {
+      width: 48px;
+      border: none;
+      background: transparent;
+      text-align: center;
+      font-family: var(--font-display);
+      font-size: 18px;
+      font-weight: 800;
+      font-variant-numeric: tabular-nums;
+      color: #232245;
+      outline: none;
+      -moz-appearance: textfield;
+    }
+
+    .cen-calc-num::-webkit-outer-spin-button,
+    .cen-calc-num::-webkit-inner-spin-button {
+      -webkit-appearance: none;
+      margin: 0;
+    }
+
+    /* Live golden/purple summary panel */
+    .cen-calc-summary {
+      background: linear-gradient(168deg, #62157d 0%, #3b0d5a 100%);
+      color: #ffffff;
+      border-radius: 28px;
+      padding: 28px 26px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      align-items: center;
+      text-align: center;
+      box-shadow: 0 16px 34px rgba(58, 13, 90, 0.28);
+    }
+
+    .cen-sum-pill {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      height: 28px;
+      padding: 0 16px;
+      border-radius: 999px;
+      background: #fcb900;
+      color: #281800;
+      font-size: 10.5px;
+      font-weight: 900;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+
+    .cen-sum-total {
+      font-family: var(--font-display);
+      font-size: clamp(46px, 5vw, 58px);
+      font-weight: 800;
+      line-height: 1;
+      color: #ffcf29;
+      font-variant-numeric: tabular-nums;
+      margin-bottom: 18px;
+      text-shadow: 0 4px 16px rgba(20, 4, 34, 0.35);
+    }
+
+    .cen-sum-breakdown {
+      width: 100%;
+      background: #4b1169;
+      border-radius: 20px;
+      padding: 16px 18px;
+      font-size: 13.5px;
+      line-height: 1.72;
+      font-weight: 600;
+      color: rgba(255, 255, 255, 0.9);
+      text-align: left;
+      font-variant-numeric: tabular-nums;
+      margin-bottom: 22px;
+    }
+
+    .cen-sum-breakdown strong {
+      color: #ffcf29;
+      font-weight: 800;
+    }
+
+    /* Pakiety specjalne below calculator using shared .tribe-grid */
+    .cen-packages-wrap {
+      padding-bottom: 64px;
+    }
+
+    .cen-step-cta {
+      margin-top: 12px;
+      padding: 8px 12px 8px 18px;
+      font-size: 10.5px;
+      gap: 10px;
+    }
+
+    .cen-btn-cyan {
+      background: linear-gradient(180deg, #43e0e2 0%, #1ea7c4 100%);
+      color: #082e3b;
+      box-shadow: 0 6px 18px rgba(30, 167, 196, 0.38);
+    }
+
+    .cen-btn-cyan .btn-circle-icon {
+      background: rgba(8, 46, 59, 0.14);
+      color: #082e3b;
+    }
+
+    .cen-btn-cyan:hover {
+      box-shadow: 0 10px 24px rgba(30, 167, 196, 0.5);
+    }
+
+    /* ------------------------------------------------------------------------
+       RESPONSIVE BREAKPOINTS
+       ------------------------------------------------------------------------ */
+    @media (max-width: 1240px) {
+      .cen-hero-art--left {
+        left: 8px;
+        width: 170px;
+      }
+
+      .cen-hero-art--right {
+        right: 8px;
+        width: 196px;
+      }
+    }
+
+    @media (max-width: 1060px) {
+      .cen-hero-art {
+        display: none;
+      }
+
+      .cen-extras-row {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    @media (max-width: 960px) {
+      .cen-hero-art,
+      .tribe-visual,
+      .contact-visual {
+        display: none !important;
+      }
+
+      .cen-valley-header,
+      .cen-cosmic-header,
+      .cen-calc-head {
+        text-align: center;
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .cen-calc-head {
+        margin-bottom: 18px;
+      }
+
+      .cen-capsules-grid {
+        margin-left: auto;
+        margin-right: auto;
+        justify-items: center;
+      }
+
+      .cen-capsule {
+        width: 100%;
+        text-align: center;
+        align-items: center;
+      }
+
+      .cen-perks-stack {
+        align-items: center;
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .cen-perk-pill--1,
+      .cen-perk-pill--2,
+      .cen-perk-pill--3 {
+        transform: none;
+      }
+
+      .cen-perk-pill {
+        width: 100%;
+        justify-content: center;
+        text-align: center;
+        border-radius: 26px;
+        padding: 16px 18px;
+      }
+
+      .cen-perk-main {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 10px;
+      }
+
+      .cen-valley-footnote {
+        text-align: center;
+      }
+
+      .cen-extras-row {
+        margin-left: auto;
+        margin-right: auto;
+        justify-items: center;
+      }
+
+      .cen-extra-tile {
+        width: 100%;
+        text-align: center;
+        align-items: center;
+      }
+
+      .cen-calc-card {
+        grid-template-columns: 1fr;
+        padding: 26px;
+        max-width: 560px;
+        margin: 0 auto;
+      }
+
+      .cen-calc-row {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 12px;
+      }
+
+      .cen-calc-label-wrap {
+        text-align: center;
+      }
+
+      .cen-calc-select {
+        width: 100%;
+        max-width: 320px;
+        min-width: 0;
+        text-align: center;
+        text-align-last: center;
+      }
+
+      .cen-stepper {
+        align-self: center;
+        margin: 0 auto;
+      }
+
+      .cen-calc-summary {
+        align-items: center;
+        text-align: center;
+      }
+
+      .cen-sum-breakdown {
+        text-align: center;
+      }
+
+      .cen-packages-wrap,
+      .cen-packages-wrap .tribe-content {
+        text-align: center;
+      }
+
+      .cen-packages-wrap .tribe-content {
+        max-width: 520px;
+        margin: 0 auto;
+      }
+
+      .cen-packages-wrap .steps-list {
+        text-align: center;
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .cen-packages-wrap .step-item {
+        align-items: center;
+        text-align: center;
+      }
+
+      .cen-packages-wrap .cen-step-cta {
+        margin-left: auto;
+        margin-right: auto;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .cen-moon {
+        left: 5%;
+        top: 44px;
+        width: 36px;
+        height: 36px;
+      }
+
+      .cs-6,
+      .cs-8,
+      .cs-10,
+      .cs-11 {
+        display: none;
+      }
+
+      .cen-capsules-grid {
+        grid-template-columns: 1fr;
+        max-width: 420px;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .cen-cloud-valley svg {
+        width: 190%;
+        margin-left: -45%;
+        height: 68px;
+      }
+
+      .cen-extras-row {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+      }
+
+      .cen-calc-select {
+        max-width: 100%;
+      }
+    }
+
+    @media (max-width: 580px) {
+      .cen-hero {
+        padding-top: 96px;
+      }
+
+      .cen-hero-inner {
+        padding-bottom: 38px;
+      }
+
+      .cen-hero-sub {
+        font-size: 14.5px;
+      }
+
+      .cen-cap-price {
+        font-size: 50px;
+      }
+
+      .cen-calc-card {
+        padding: 20px 18px;
+        border-radius: 28px;
+      }
+
+      .cen-calc-summary {
+        padding: 24px 18px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- TOP NAVIGATION -->
+  <header class="site-header" id="top">
+    <div class="header-top-stripe"></div>
+    <div class="container header-inner">
+      <a href="index.html" class="logo-tab" aria-label="MAX FUN – Planeta Zabawy">
+        <img src="assets/photos/max-fun-logo-alpha.webp" alt="MAX FUN Logo" class="logo-img" />
+        <span class="logo-sub">PLANETA ZABAWY</span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Główna nawigacja">
+        <a href="index.html" class="nav-link">START</a>
+        <a href="atrakcje.html" class="nav-link">ATRAKCJE</a>
+        <a href="cennik.html" class="nav-link active">CENNIK</a>
+        <div class="nav-dropdown">
+          <button type="button" class="nav-link nav-dropdown-trigger" aria-expanded="false">
+            <span>OFERTA</span>
+            <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </button>
+          <div class="nav-dropdown-menu">
+            <a href="urodziny.html">Oferta Urodzinowa</a>
+            <a href="grupy.html">Oferta Grupowa &amp; Mikołajkowa</a>
+            <a href="nocowanki.html">Nocowanki i Warsztaty <span class="nav-badge-new">NOWE</span></a>
+          </div>
+        </div>
+        <a href="kawiarnia.html" class="nav-link">KAWIARNIA</a>
+        <a href="kontakt.html" class="nav-link">KONTAKT</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Otwórz menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         SECTION 1: FLOATING TWILIGHT HERO + BILLOWING CLOUD VALLEY
+    ========================================================== -->
+    <section class="cen-hero" id="start">
+      <div class="cen-hero-sky" aria-hidden="true">
+        <div class="cen-moon"></div>
+        <span class="cen-star cen-star--lg cs-1"></span>
+        <span class="cen-star cen-star--cyan cs-2"></span>
+        <span class="cen-star cs-3"></span>
+        <span class="cen-star cen-star--gold cs-4"></span>
+        <span class="cen-star cen-star--lg cs-5"></span>
+        <span class="cen-star cs-6"></span>
+        <span class="cen-star cen-star--cyan cs-7"></span>
+        <span class="cen-star cs-8"></span>
+        <span class="cen-star cen-star--gold cs-9"></span>
+        <span class="cen-star cs-10"></span>
+        <span class="cen-star cs-11"></span>
+        <span class="cen-star cs-12"></span>
+      </div>
+
+      <div class="cen-hero-art cen-hero-art--left" aria-hidden="true">
+        <img src="assets/illustrations/mascot-explorer.png" alt="" />
+      </div>
+      <div class="cen-hero-art cen-hero-art--right" aria-hidden="true">
+        <img src="assets/illustrations/hero-kart.png" alt="" />
+      </div>
+
+      <div class="container">
+        <div class="cen-hero-inner">
+          <h1 class="cen-hero-title">
+            <span>Prosty cennik,</span>
+            <span>zabawa bez limitu</span>
+          </h1>
+          <p class="cen-hero-sub">
+            Bilet całodzienny obejmuje automaty na żetony oraz darmowe wejście dla dwóch opiekunów.
+          </p>
+          <div class="cen-hero-actions">
+            <a href="#bilety" class="btn-pill btn-yellow">
+              <span>BILETY CAŁODZIENNE</span>
+              <span class="btn-circle-icon" aria-hidden="true">
+                <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+              </span>
+            </a>
+            <a href="#kalkulator" class="btn-pill cen-btn-white">
+              <span>KALKULATOR WIZYTY</span>
+              <span class="btn-circle-icon" aria-hidden="true">
+                <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+              </span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Thick Billowing Pure White Cloud Valley SVG -->
+      <div class="cen-cloud-valley" aria-hidden="true">
+        <svg viewBox="0 0 1440 156" preserveAspectRatio="none">
+          <path d="M0,104 C56,52 142,46 216,86 C268,42 356,42 414,88 C472,72 544,88 594,116 C648,108 792,108 846,116 C896,88 968,72 1026,88 C1084,42 1172,42 1224,86 C1298,46 1384,52 1440,104 L1440,156 L0,156 Z" fill="#ffffff" opacity="0.28"></path>
+          <path d="M0,118 C48,66 132,58 198,96 C252,48 346,52 396,102 C454,84 522,98 574,128 C646,120 794,120 866,128 C918,98 986,84 1044,102 C1094,52 1188,48 1242,96 C1308,58 1392,66 1440,118 L1440,156 L0,156 Z" fill="#ffffff"></path>
+        </svg>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 2: WHITE CLOUD VALLEY STAGE (#bilety)
+    ========================================================== -->
+    <section class="cen-valley-section" id="bilety">
+      <div class="container cen-valley-inner">
+        <header class="cen-valley-header">
+          <h2 class="cen-valley-title">Bilety całodzienne, przejrzyste dla każdego</h2>
+          <p class="cen-valley-sub">Codziennie 9:00 – 21:00 · bez limitu czasu zabawy</p>
+        </header>
+
+        <!-- Two pixel-identical solid pricing capsules -->
+        <div class="cen-capsules-grid">
+          <article class="cen-capsule cen-capsule--sky">
+            <h3 class="cen-cap-title">Poniedziałek – Czwartek</h3>
+            <div class="cen-cap-price">45 zł</div>
+            <p class="cen-cap-caption">bilet całodzienny</p>
+            <a href="#kalkulator" class="btn-pill btn-yellow">
+              <span>POLICZ WIZYTĘ</span>
+              <span class="btn-circle-icon" aria-hidden="true">
+                <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+              </span>
+            </a>
+          </article>
+
+          <article class="cen-capsule cen-capsule--gold">
+            <h3 class="cen-cap-title">Piątek – Niedziela i Święta</h3>
+            <div class="cen-cap-price">55 zł</div>
+            <p class="cen-cap-caption">bilet całodzienny</p>
+            <a href="#kalkulator" class="btn-pill btn-magenta">
+              <span>POLICZ WIZYTĘ</span>
+              <span class="btn-circle-icon" aria-hidden="true">
+                <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+              </span>
+            </a>
+          </article>
+        </div>
+
+        <!-- Staggered Tactile Floating White Pill-Badges -->
+        <div class="cen-perks-stack">
+          <div class="cen-perk-pill cen-perk-pill--1">
+            <div class="cen-perk-main">
+              <span class="cen-perk-orb cen-orb--cyan" aria-hidden="true">1</span>
+              <span class="cen-perk-text">Dwóch rodziców lub opiekunów wchodzi gratis</span>
+            </div>
+          </div>
+
+          <div class="cen-perk-pill cen-perk-pill--2">
+            <div class="cen-perk-main">
+              <span class="cen-perk-orb cen-orb--magenta" aria-hidden="true">2</span>
+              <span class="cen-perk-text">Karta Dużej Rodziny −15% · Dzieci z niepełnosprawnością −50%*</span>
+            </div>
+          </div>
+
+          <div class="cen-perk-pill cen-perk-pill--3">
+            <div class="cen-perk-main">
+              <span class="cen-perk-orb cen-orb--yellow" aria-hidden="true">3</span>
+              <span class="cen-perk-text">Automaty na żetony w cenie biletu całodziennego</span>
+            </div>
+          </div>
+        </div>
+
+        <p class="cen-valley-footnote">* Zniżki obowiązują po okazaniu ważnego dokumentu dziecka.</p>
+      </div>
+
+      <!-- Rolling Curve Transition into Deep Cosmic Purple Strip -->
+      <div class="wave-divider cen-wave-to-cosmic" aria-hidden="true">
+        <svg viewBox="0 0 1440 84" preserveAspectRatio="none">
+          <path d="M0,44 C320,8 680,78 1060,28 C1240,6 1360,22 1440,38 L1440,84 L0,84 Z" fill="#251352"></path>
+        </svg>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 3: DEEP COSMIC PURPLE FINALE STRIP (6 EXTRA TILES)
+    ========================================================== -->
+    <section class="cen-cosmic-section" id="atrakcje-ekstra">
+      <div class="container cen-cosmic-inner">
+        <header class="cen-cosmic-header">
+          <h2 class="cen-cosmic-title">Atrakcje ekstra już od 6 zł</h2>
+          <p class="cen-cosmic-desc">
+            Dodatkowe emocje dostępne poza biletem podstawowym — wybierasz tylko to, na co masz ochotę.
+          </p>
+        </header>
+
+        <div class="cen-extras-row">
+          <article class="cen-extra-tile">
+            <div class="cen-extra-top">
+              <h3 class="cen-extra-title">VR</h3>
+              <span class="cen-extra-meta">sesja · 1 os.</span>
+            </div>
+            <strong class="cen-extra-price">9 zł</strong>
+          </article>
+
+          <article class="cen-extra-tile">
+            <div class="cen-extra-top">
+              <h3 class="cen-extra-title">Gokarty</h3>
+              <span class="cen-extra-meta">5 min jazdy</span>
+            </div>
+            <strong class="cen-extra-price">6 zł</strong>
+          </article>
+
+          <article class="cen-extra-tile">
+            <div class="cen-extra-top">
+              <h3 class="cen-extra-title">Symulator auta</h3>
+              <span class="cen-extra-meta">10 min jazdy</span>
+            </div>
+            <strong class="cen-extra-price">6 zł</strong>
+          </article>
+
+          <article class="cen-extra-tile">
+            <div class="cen-extra-top">
+              <h3 class="cen-extra-title">Symulator wyścigowy</h3>
+              <span class="cen-extra-meta">7 min jazdy</span>
+            </div>
+            <strong class="cen-extra-price">9 zł</strong>
+          </article>
+
+          <article class="cen-extra-tile">
+            <div class="cen-extra-top">
+              <h3 class="cen-extra-title">Drop VR</h3>
+              <span class="cen-extra-meta">sesja · 1 os.</span>
+            </div>
+            <strong class="cen-extra-price">9 zł</strong>
+          </article>
+
+          <article class="cen-extra-tile">
+            <div class="cen-extra-top">
+              <h3 class="cen-extra-title">Motor VR 360°</h3>
+              <span class="cen-extra-meta">sesja · 1 os.</span>
+            </div>
+            <strong class="cen-extra-price">9 zł</strong>
+          </article>
+        </div>
+      </div>
+
+      <!-- Wave Transition into Royal Purple Calculator & Special Offers -->
+      <div class="wave-divider cen-wave-to-purple" aria-hidden="true">
+        <svg viewBox="0 0 1440 84" preserveAspectRatio="none">
+          <path d="M0,38 C280,82 640,12 1020,54 C1220,76 1350,48 1440,26 L1440,84 L0,84 Z" fill="#76198c"></path>
+        </svg>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 4: KALKULATOR WIZYTY RODZINNEJ + PAKIETY SPECJALNE
+    ========================================================== -->
+    <section class="cen-calc-section" id="kalkulator">
+      <svg class="section-dotted-arc arc-tribe" viewBox="0 0 1200 420" fill="none" aria-hidden="true">
+        <path d="M-40 320 C 260 40, 740 420, 1240 110" stroke="rgba(255,255,255,0.16)" stroke-width="2" stroke-dasharray="6 8" />
+      </svg>
+
+      <div class="container cen-calc-container">
+        <header class="cen-calc-head">
+          <h2 class="section-heading-playful">Kalkulator wizyty rodzinnej</h2>
+          <p class="cen-calc-lead">Wybierz dzień tygodnia, liczbę dzieci i dodatkowe atrakcje — od razu poznasz łączny koszt.</p>
+        </header>
+
+        <div class="mf-fold-wrap" style="margin-bottom:20px;">
+          <button type="button" class="mf-fold-trigger mf-fold-mobile-only-btn" data-fold-toggle="#cennikCalcFold" aria-expanded="false" aria-controls="cennikCalcFold" data-label-closed="Otwórz kalkulator wizyty" data-label-open="Ukryj kalkulator wizyty">Otwórz kalkulator wizyty</button>
+        </div>
+
+        <div id="cennikCalcFold" class="mf-mobile-fold">
+          <div class="cen-calc-card">
+            <div class="cen-calc-controls">
+              <div class="cen-calc-row">
+                <div class="cen-calc-label-wrap">
+                  <label for="calcDay">Dzień tygodnia</label>
+                  <small>Bilet całodzienny bez limitu czasu</small>
+                </div>
+                <select id="calcDay" class="cen-calc-select">
+                  <option value="45">Pon–Czw (45 zł)</option>
+                  <option value="55">Pt–Nd i Święta (55 zł)</option>
+                </select>
+              </div>
+
+              <div class="cen-calc-row">
+                <div class="cen-calc-label-wrap">
+                  <label for="calcKids">Liczba dzieci</label>
+                  <small>2 opiekunów na dziecko wchodzi GRATIS</small>
+                </div>
+                <div class="cen-stepper">
+                  <button type="button" class="cen-step-btn" data-target="calcKids" data-delta="-1" aria-label="Zmniejsz liczbę dzieci">&minus;</button>
+                  <input type="number" id="calcKids" class="cen-calc-num" min="1" max="20" value="2" />
+                  <button type="button" class="cen-step-btn" data-target="calcKids" data-delta="1" aria-label="Zwiększ liczbę dzieci">+</button>
+                </div>
+              </div>
+
+              <div class="cen-calc-row">
+                <div class="cen-calc-label-wrap">
+                  <label for="calcDiscount">Zniżka na bilety</label>
+                  <small>Obowiązuje po okazaniu dokumentu dziecka</small>
+                </div>
+                <select id="calcDiscount" class="cen-calc-select">
+                  <option value="0">Brak zniżki (0%)</option>
+                  <option value="0.15">Karta Dużej Rodziny (−15%)</option>
+                  <option value="0.5">Niepełnosprawność (−50%)</option>
+                </select>
+              </div>
+
+              <div class="cen-calc-row">
+                <div class="cen-calc-label-wrap">
+                  <label for="calcKarts">Przejazdy Gokarty</label>
+                  <small><span class="nowrap">6 zł / 5 min</span> jazdy (opcjonalnie)</small>
+                </div>
+                <div class="cen-stepper">
+                  <button type="button" class="cen-step-btn" data-target="calcKarts" data-delta="-1" aria-label="Zmniejsz liczbę przejazdów gokartami">&minus;</button>
+                  <input type="number" id="calcKarts" class="cen-calc-num" min="0" max="30" value="2" />
+                  <button type="button" class="cen-step-btn" data-target="calcKarts" data-delta="1" aria-label="Zwiększ liczbę przejazdów gokartami">+</button>
+                </div>
+              </div>
+
+              <div class="cen-calc-row">
+                <div class="cen-calc-label-wrap">
+                  <label for="calcVr">Sesje VR (VR / Drop VR / Motor VR)</label>
+                  <small><span class="nowrap">9 zł / sesja</span> · 1 osoba (opcjonalnie)</small>
+                </div>
+                <div class="cen-stepper">
+                  <button type="button" class="cen-step-btn" data-target="calcVr" data-delta="-1" aria-label="Zmniejsz liczbę sesji VR">&minus;</button>
+                  <input type="number" id="calcVr" class="cen-calc-num" min="0" max="30" value="1" />
+                  <button type="button" class="cen-step-btn" data-target="calcVr" data-delta="1" aria-label="Zwiększ liczbę sesji VR">+</button>
+                </div>
+              </div>
+            </div>
+
+            <aside class="cen-calc-summary" aria-label="Podsumowanie kalkulatora">
+              <div>
+                <span class="cen-sum-pill">SZACOWANA SUMA WIZYTY</span>
+                <div class="cen-sum-total" id="calcTotal" aria-live="polite">111 zł</div>
+              </div>
+              <div class="cen-sum-breakdown" id="calcBreakdown">
+                2 × bilet całodzienny (45 zł): <strong>90 zł</strong><br />
+                2 × Gokarty (6 zł): <strong>12 zł</strong><br />
+                1 × Sesja VR (9 zł): <strong>9 zł</strong><br />
+                Opiekunowie (do 4 os.): <strong>GRATIS</strong>
+              </div>
+              <a href="kontakt.html" class="btn-pill btn-yellow">
+                <span>MASZ PYTANIA? KONTAKT</span>
+                <span class="btn-circle-icon" aria-hidden="true">
+                  <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                </span>
+              </a>
+            </aside>
+          </div>
+        </div>
+      </div>
+
+      <!-- Special Packages directly below on clean purple background -->
+      <div class="container tribe-grid cen-packages-wrap" id="pakiety">
+        <div class="tribe-visual">
+          <div class="mascot-wrap">
+            <img src="assets/illustrations/mascot-explorer.png" alt="Odkrywca Planety Zabawy Max Fun z goglami VR" class="mascot-img" />
+            <div class="mascot-shadow" aria-hidden="true"></div>
+          </div>
+        </div>
+
+        <div class="tribe-content">
+          <h2 class="section-heading-playful">Szukasz oferty specjalnej?</h2>
+
+          <ol class="steps-list">
+            <li class="step-item">
+              <div class="step-badge badge-cyan">1</div>
+              <div class="step-text">
+                <h3>Urodziny — od <span class="nowrap">720 zł</span></h3>
+                <p>Wyłączna loża urodzinowa, kolorowa zastawa, przekąski, zabawa bez limitu i automaty w cenie.</p>
+                <a href="urodziny.html" class="btn-pill cen-btn-cyan cen-step-cta">
+                  <span>ZOBACZ URODZINY</span>
+                  <span class="btn-circle-icon" aria-hidden="true">
+                    <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                  </span>
+                </a>
+              </div>
+            </li>
+
+            <li class="step-item">
+              <div class="step-badge badge-yellow">2</div>
+              <div class="step-text">
+                <h3>Grupy zorganizowane — od <span class="nowrap">40,50 zł/os.</span></h3>
+                <p>Preferencyjne bilety dla szkół i przedszkoli od 15 osób, darmowa kawa dla opiekunów oraz pakiety mikołajkowe.</p>
+                <a href="grupy.html" class="btn-pill btn-yellow cen-step-cta">
+                  <span>OFERTA GRUPOWA</span>
+                  <span class="btn-circle-icon" aria-hidden="true">
+                    <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                  </span>
+                </a>
+              </div>
+            </li>
+
+            <li class="step-item">
+              <div class="step-badge badge-magenta">3</div>
+              <div class="step-text">
+                <h3>Nocowanki i Warsztaty — od <span class="nowrap">79 zł</span></h3>
+                <p>Kreatywne warsztaty (<span class="nowrap">79 zł</span>) i całonocne nocowanki tematyczne z kinem oraz wyżywieniem (<span class="nowrap">159 zł/os.</span>).</p>
+                <a href="nocowanki.html" class="btn-pill btn-magenta cen-step-cta">
+                  <span>NOCOWANKI I WARSZTATY</span>
+                  <span class="btn-circle-icon" aria-hidden="true">
+                    <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                  </span>
+                </a>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+
+      <!-- Rolling Wave into Electric Blue Footer -->
+      <div class="wave-divider wave-to-footer" aria-hidden="true">
+        <svg viewBox="0 0 1440 84" preserveAspectRatio="none">
+          <path d="M0,18 C360,92 840,-12 1440,56 L1440,84 L0,84 Z" fill="#258ae0"></path>
+        </svg>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       SECTION 9: FOOTER (Electric Blue Wave Footer)
+  ========================================================== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="footer-logo-link">
+          <img src="assets/photos/max-fun-logo-alpha.webp" alt="MAX FUN Logo" class="footer-logo-img" />
+        </a>
+        <p class="footer-tagline">Planeta Zabawy w Olsztynie — automaty, trampoliny, VR, gokarty i kawiarnia dla całej rodziny.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>NAWIGACJA</h4>
+        <ul>
+          <li><a href="atrakcje.html">Atrakcje</a></li>
+          <li><a href="cennik.html">Cennik i bilety</a></li>
+          <li><a href="urodziny.html">Oferta urodzinowa</a></li>
+          <li><a href="grupy.html">Oferta grupowa</a></li>
+          <li><a href="nocowanki.html">Nocowanki i warsztaty</a></li>
+          <li><a href="kawiarnia.html">Max Fun Cafe</a></li>
+          <li><a href="kontakt.html">Kontakt i regulaminy</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>KONTAKT</h4>
+        <ul class="footer-contact-list">
+          <li>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <span><a href="tel:+48536435685">536 435 685</a> / <a href="tel:+48730332282">730 332 282</a></span>
+          </li>
+          <li>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            <a href="mailto:urodziny.olsztyn@maxfun.pl">urodziny.olsztyn@maxfun.pl</a>
+          </li>
+          <li>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span>ul. Juliana Tuwima 25, 10-747 Olsztyn<br />(Górny parking Leroy Merlin)</span>
+          </li>
+          <li>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            <span>Pon – Nd: 9:00 – 21:00</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>DOŁĄCZ DO NAS</h4>
+        <div class="social-row">
+          <a href="https://maxfun.pl/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="https://maxfun.pl/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <a href="https://maps.google.com/?q=Juliana+Tuwima+25,+10-747+Olsztyn" target="_blank" rel="noopener noreferrer" aria-label="Google Maps">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </a>
+        </div>
+        <div class="footer-docs">
+          <a href="kontakt.html#regulaminy">Regulaminy do pobrania</a>
+          <a href="kontakt.html#regulaminy">Formularz zgody rodzica</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <span>&copy; 2026 MAX FUN – Planeta Zabawy Olsztyn</span>
+        <div class="footer-legal">
+          <a href="https://maxfun.pl/" target="_blank" rel="noopener noreferrer">Regulamin</a>
+          <a href="https://maxfun.pl/" target="_blank" rel="noopener noreferrer">Polityka prywatności</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    (function () {
+      const dayEl = document.getElementById('calcDay');
+      const kidsEl = document.getElementById('calcKids');
+      const discountEl = document.getElementById('calcDiscount');
+      const kartsEl = document.getElementById('calcKarts');
+      const vrEl = document.getElementById('calcVr');
+      const totalEl = document.getElementById('calcTotal');
+      const breakdownEl = document.getElementById('calcBreakdown');
+
+      function formatPln(amount) {
+        const rounded = Math.round(amount * 100) / 100;
+        return Number.isInteger(rounded)
+          ? rounded + ' zł'
+          : rounded.toFixed(2).replace('.', ',') + ' zł';
+      }
+
+      function clampInt(el, min, max) {
+        const parsed = parseInt(el.value, 10);
+        if (Number.isNaN(parsed)) return min;
+        return Math.max(min, Math.min(max, parsed));
+      }
+
+      function updateCalc() {
+        const ticketPrice = Number(dayEl.value) || 45;
+        const kids = clampInt(kidsEl, 1, 20);
+        const discountRate = Number(discountEl.value) || 0;
+        const karts = clampInt(kartsEl, 0, 30);
+        const vr = clampInt(vrEl, 0, 30);
+
+        const rawTickets = kids * ticketPrice;
+        const discountSavings = rawTickets * discountRate;
+        const ticketsTotal = rawTickets - discountSavings;
+        const kartsTotal = karts * 6;
+        const vrTotal = vr * 9;
+        const grandTotal = ticketsTotal + kartsTotal + vrTotal;
+
+        totalEl.textContent = formatPln(grandTotal);
+
+        const lines = [];
+        lines.push(`${kids} × bilet całodzienny (${ticketPrice} zł): <strong>${formatPln(ticketsTotal)}</strong>`);
+        if (discountRate > 0) {
+          const pct = Math.round(discountRate * 100);
+          lines.push(`Zniżka −${pct}% na bilety: <strong>−${formatPln(discountSavings)}</strong>`);
+        }
+        if (karts > 0) {
+          lines.push(`${karts} × Gokarty (6 zł): <strong>${formatPln(kartsTotal)}</strong>`);
+        }
+        if (vr > 0) {
+          lines.push(`${vr} × Sesja VR (9 zł): <strong>${formatPln(vrTotal)}</strong>`);
+        }
+        lines.push(`Opiekunowie (do ${kids * 2} os.): <strong>GRATIS</strong>`);
+
+        breakdownEl.innerHTML = lines.join('<br />');
+      }
+
+      document.querySelectorAll('.cen-step-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const input = document.getElementById(btn.dataset.target);
+          if (!input) return;
+          const min = parseInt(input.min, 10) || 0;
+          const max = parseInt(input.max, 10) || 99;
+          const delta = parseInt(btn.dataset.delta, 10) || 0;
+          const current = clampInt(input, min, max);
+          input.value = String(Math.max(min, Math.min(max, current + delta)));
+          updateCalc();
+        });
+      });
+
+      [dayEl, kidsEl, discountEl, kartsEl, vrEl].forEach((el) => {
+        el.addEventListener('input', updateCalc);
+        el.addEventListener('change', updateCalc);
+      });
+
+      updateCalc();
+    })();
+  </script>
+</body>
+</html>
